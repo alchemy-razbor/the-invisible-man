@@ -1,0 +1,3958 @@
+{
+  "bookId": "the-invisible-man",
+  "bookTitle": "Человек-невидимка",
+  "bookAuthor": "Герберт Уэллс, 1897",
+  "totalDurationSec": 9876.47,
+  "defaultQuestionDurationSec": 12,
+  "chapters": [
+    {
+      "id": "ch00",
+      "number": 0,
+      "title": "Раздел 0. Об авторе и книге",
+      "shortTitle": "Об авторе и книге",
+      "duration": 262.48,
+      "audio": "media/chapters/ch00.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch00_001.webp",
+          "title": "Газетный киоск"
+        },
+        {
+          "time": 19.84,
+          "src": "media/slides/ch00_002.webp",
+          "title": "Читатели еженедельника"
+        },
+        {
+          "time": 29.4,
+          "src": "media/slides/ch00_003.webp",
+          "title": "Книга в красном переплёте"
+        },
+        {
+          "time": 62.88,
+          "src": "media/slides/ch00_004.webp",
+          "title": "Стол писателя"
+        },
+        {
+          "time": 73.92,
+          "src": "media/slides/ch00_005.webp",
+          "title": "Две рукописи"
+        },
+        {
+          "time": 98.32,
+          "src": "media/slides/ch00_006.webp",
+          "title": "Пустой костюм на сцене"
+        },
+        {
+          "time": 105.52,
+          "src": "media/slides/ch00_007.webp",
+          "title": "Пастух и кольцо"
+        },
+        {
+          "time": 110.08,
+          "src": "media/slides/ch00_008.webp",
+          "title": "Исчезающий пастух"
+        },
+        {
+          "time": 117.36,
+          "src": "media/slides/ch00_009.webp",
+          "title": "Спор философов"
+        },
+        {
+          "time": 126.24,
+          "src": "media/slides/ch00_010.webp",
+          "title": "Вопрос об уникальности"
+        },
+        {
+          "time": 135.12,
+          "src": "media/slides/ch00_011.webp",
+          "title": "Деревня Айпинг"
+        },
+        {
+          "time": 140.68,
+          "src": "media/slides/ch00_012.webp",
+          "title": "Усадьба на холме"
+        },
+        {
+          "time": 144.68,
+          "src": "media/slides/ch00_013.webp",
+          "title": "Мальчик в библиотеке"
+        },
+        {
+          "time": 152.24,
+          "src": "media/slides/ch00_014.webp",
+          "title": "Дюны и дорога"
+        },
+        {
+          "time": 156.24,
+          "src": "media/slides/ch00_015.webp",
+          "title": "Обсерватория в парке"
+        },
+        {
+          "time": 169.44,
+          "src": "media/slides/ch00_016.webp",
+          "title": "Газеты о бомбистах"
+        },
+        {
+          "time": 173.44,
+          "src": "media/slides/ch00_017.webp",
+          "title": "Лаборатория физика"
+        },
+        {
+          "time": 184.88,
+          "src": "media/slides/ch00_018.webp",
+          "title": "Снимок руки"
+        },
+        {
+          "time": 206.2,
+          "src": "media/slides/ch00_019.webp",
+          "title": "Хроникёр"
+        },
+        {
+          "time": 256.68,
+          "src": "media/slides/ch00_020.webp",
+          "title": "Метель на дороге"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 1,
+          "time": 124.1,
+          "end": 135.78,
+          "title": "Что делает человека уникальным и как разобрать «Войну миров» по формуле?"
+        },
+        {
+          "number": 18,
+          "time": 192.9,
+          "end": 198.16,
+          "title": "Зачем Уэллс написал эту книгу, если очевидные ответы банальны?"
+        },
+        {
+          "number": 33,
+          "time": 215.12,
+          "end": 228.58,
+          "title": "Что в книге про викторианскую эпоху, а что про людей вообще?"
+        }
+      ]
+    },
+    {
+      "id": "ch01",
+      "number": 1,
+      "title": "Раздел 1. Появление незнакомца",
+      "shortTitle": "Появление незнакомца",
+      "duration": 277.3,
+      "audio": "media/chapters/ch01.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch01_001.webp",
+          "title": "Путник в метели"
+        },
+        {
+          "time": 29.12,
+          "src": "media/slides/ch01_002.webp",
+          "title": "Гостиница в снегу"
+        },
+        {
+          "time": 39.92,
+          "src": "media/slides/ch01_003.webp",
+          "title": "«Затопите камин!»"
+        },
+        {
+          "time": 47.08,
+          "src": "media/slides/ch01_004.webp",
+          "title": "Слова о милосердии"
+        },
+        {
+          "time": 52.08,
+          "src": "media/slides/ch01_005.webp",
+          "title": "Два соверена"
+        },
+        {
+          "time": 66.0,
+          "src": "media/slides/ch01_006.webp",
+          "title": "Хозяйка у плиты"
+        },
+        {
+          "time": 92.44,
+          "src": "media/slides/ch01_007.webp",
+          "title": "Гость у окна"
+        },
+        {
+          "time": 116.24,
+          "src": "media/slides/ch01_008.webp",
+          "title": "Взгляд через плечо"
+        },
+        {
+          "time": 136.48,
+          "src": "media/slides/ch01_009.webp",
+          "title": "Хозяйка накрывает на стол"
+        },
+        {
+          "time": 147.56,
+          "src": "media/slides/ch01_010.webp",
+          "title": "Горчица на подносе"
+        },
+        {
+          "time": 152.68,
+          "src": "media/slides/ch01_011.webp",
+          "title": "Белое под столом"
+        },
+        {
+          "time": 173.32,
+          "src": "media/slides/ch01_012.webp",
+          "title": "«Шляпу оставьте»"
+        },
+        {
+          "time": 187.6,
+          "src": "media/slides/ch01_013.webp",
+          "title": "Забинтованная голова"
+        },
+        {
+          "time": 217.88,
+          "src": "media/slides/ch01_014.webp",
+          "title": "Хозяйка окаменела"
+        },
+        {
+          "time": 225.0,
+          "src": "media/slides/ch01_015.webp",
+          "title": "«Благодарю»"
+        },
+        {
+          "time": 229.44,
+          "src": "media/slides/ch01_016.webp",
+          "title": "Слепые очки вслед"
+        },
+        {
+          "time": 246.72,
+          "src": "media/slides/ch01_017.webp",
+          "title": "Он опускает штору"
+        },
+        {
+          "time": 254.88,
+          "src": "media/slides/ch01_018.webp",
+          "title": "Завтрак в полумраке"
+        },
+        {
+          "time": 258.88,
+          "src": "media/slides/ch01_019.webp",
+          "title": "Пальто на козлах"
+        },
+        {
+          "time": 269.72,
+          "src": "media/slides/ch01_020.webp",
+          "title": "«Водолазный шлем»"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 2,
+          "time": 36.92,
+          "end": 39.92,
+          "title": "Какую задачу ставит себе Уэллс и что значат первые слова героя?"
+        },
+        {
+          "number": 31,
+          "time": 75.52,
+          "end": 92.22,
+          "title": "Какой символ в книге главный?"
+        }
+      ]
+    },
+    {
+      "id": "ch02",
+      "number": 2,
+      "title": "Раздел 2. Часовщик Тедди Генфри",
+      "shortTitle": "Часовщик Тедди Генфри",
+      "duration": 316.6,
+      "audio": "media/chapters/ch02.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch02_001.webp",
+          "title": "Трубка без рта"
+        },
+        {
+          "time": 22.96,
+          "src": "media/slides/ch02_002.webp",
+          "title": "Разговорчивая хозяйка"
+        },
+        {
+          "time": 34.2,
+          "src": "media/slides/ch02_003.webp",
+          "title": "Племянник с косой"
+        },
+        {
+          "time": 41.96,
+          "src": "media/slides/ch02_004.webp",
+          "title": "«Дайте спичек»"
+        },
+        {
+          "time": 57.88,
+          "src": "media/slides/ch02_005.webp",
+          "title": "Часовщик входит"
+        },
+        {
+          "time": 78.0,
+          "src": "media/slides/ch02_006.webp",
+          "title": "Пасть в отблесках камина"
+        },
+        {
+          "time": 96.84,
+          "src": "media/slides/ch02_007.webp",
+          "title": "Морской рак"
+        },
+        {
+          "time": 114.92,
+          "src": "media/slides/ch02_008.webp",
+          "title": "«Комната эта моя»"
+        },
+        {
+          "time": 131.6,
+          "src": "media/slides/ch02_009.webp",
+          "title": "Экспериментальная химия"
+        },
+        {
+          "time": 165.76,
+          "src": "media/slides/ch02_010.webp",
+          "title": "Часы под зелёным абажуром"
+        },
+        {
+          "time": 171.4,
+          "src": "media/slides/ch02_011.webp",
+          "title": "Неподвижный взгляд"
+        },
+        {
+          "time": 183.96,
+          "src": "media/slides/ch02_012.webp",
+          "title": "«Погода…»"
+        },
+        {
+          "time": 197.2,
+          "src": "media/slides/ch02_013.webp",
+          "title": "Обиженный часовщик"
+        },
+        {
+          "time": 212.96,
+          "src": "media/slides/ch02_014.webp",
+          "title": "Встреча на углу"
+        },
+        {
+          "time": 224.92,
+          "src": "media/slides/ch02_015.webp",
+          "title": "«Переодетый он!»"
+        },
+        {
+          "time": 238.72,
+          "src": "media/slides/ch02_016.webp",
+          "title": "Сундуки с камнями"
+        },
+        {
+          "time": 262.28,
+          "src": "media/slides/ch02_017.webp",
+          "title": "Холл и мебель"
+        },
+        {
+          "time": 278.32,
+          "src": "media/slides/ch02_018.webp",
+          "title": "«Не суйся не в своё дело»"
+        },
+        {
+          "time": 282.32,
+          "src": "media/slides/ch02_019.webp",
+          "title": "Сон о белых головах"
+        },
+        {
+          "time": 293.12,
+          "src": "media/slides/ch02_020.webp",
+          "title": "Хозяйка засыпает"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 3,
+          "time": 110.6,
+          "end": 114.6,
+          "title": "Кому принадлежит человек: почему его не оставят в покое?"
+        },
+        {
+          "number": 4,
+          "time": 248.7,
+          "end": 258.86,
+          "title": "Доносит ли часовщик или служит порядку?"
+        }
+      ]
+    },
+    {
+      "id": "ch03",
+      "number": 3,
+      "title": "Раздел 3. Тысяча и одна бутылка",
+      "shortTitle": "Тысяча и одна бутылка",
+      "duration": 308.92,
+      "audio": "media/chapters/ch03.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch03_001.webp",
+          "title": "Оттепель"
+        },
+        {
+          "time": 9.44,
+          "src": "media/slides/ch03_002.webp",
+          "title": "Багаж"
+        },
+        {
+          "time": 28.88,
+          "src": "media/slides/ch03_003.webp",
+          "title": "Нетерпеливый гость"
+        },
+        {
+          "time": 46.96,
+          "src": "media/slides/ch03_004.webp",
+          "title": "Собака бросается"
+        },
+        {
+          "time": 59.2,
+          "src": "media/slides/ch03_005.webp",
+          "title": "Под телегой"
+        },
+        {
+          "time": 77.6,
+          "src": "media/slides/ch03_006.webp",
+          "title": "Видение в спальне"
+        },
+        {
+          "time": 90.32,
+          "src": "media/slides/ch03_007.webp",
+          "title": "Выброшен за дверь"
+        },
+        {
+          "time": 96.2,
+          "src": "media/slides/ch03_008.webp",
+          "title": "Советчики у крыльца"
+        },
+        {
+          "time": 122.32,
+          "src": "media/slides/ch03_009.webp",
+          "title": "«Пустяки»"
+        },
+        {
+          "time": 129.8,
+          "src": "media/slides/ch03_010.webp",
+          "title": "Солома по коврам"
+        },
+        {
+          "time": 136.88,
+          "src": "media/slides/ch03_011.webp",
+          "title": "Тысяча и одна бутылка"
+        },
+        {
+          "time": 158.48,
+          "src": "media/slides/ch03_012.webp",
+          "title": "Весы и пробирки"
+        },
+        {
+          "time": 171.08,
+          "src": "media/slides/ch03_013.webp",
+          "title": "Глубокие впадины"
+        },
+        {
+          "time": 189.44,
+          "src": "media/slides/ch03_014.webp",
+          "title": "«Поставьте в счёт»"
+        },
+        {
+          "time": 193.44,
+          "src": "media/slides/ch03_015.webp",
+          "title": "Шиллинг на скатерти"
+        },
+        {
+          "time": 218.08,
+          "src": "media/slides/ch03_016.webp",
+          "title": "Хозяйка подслушивает"
+        },
+        {
+          "time": 232.0,
+          "src": "media/slides/ch03_017.webp",
+          "title": "«Терпение… Ну его!»"
+        },
+        {
+          "time": 236.0,
+          "src": "media/slides/ch03_018.webp",
+          "title": "Битое стекло под зеркалом"
+        },
+        {
+          "time": 249.12,
+          "src": "media/slides/ch03_019.webp",
+          "title": "В распивочной"
+        },
+        {
+          "time": 275.44,
+          "src": "media/slides/ch03_020.webp",
+          "title": "«Пегий»"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 41,
+          "time": 42.86,
+          "end": 46.94,
+          "title": "Почему пустоту видят «пегой»: как работают ложные гипотезы?"
+        },
+        {
+          "number": 43,
+          "time": 194.4,
+          "end": 208.26,
+          "title": "Почему в романе о гениальном физике так тщательно считают деньги?"
+        }
+      ]
+    },
+    {
+      "id": "ch04",
+      "number": 4,
+      "title": "Раздел 4. Слухи",
+      "shortTitle": "Слухи",
+      "duration": 313.14,
+      "audio": "media/chapters/ch04.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch04_001.webp",
+          "title": "Хроникёр листает записи"
+        },
+        {
+          "time": 38.56,
+          "src": "media/slides/ch04_002.webp",
+          "title": "Плата сверх счёта"
+        },
+        {
+          "time": 55.16,
+          "src": "media/slides/ch04_003.webp",
+          "title": "Холл избегает жильца"
+        },
+        {
+          "time": 61.16,
+          "src": "media/slides/ch04_004.webp",
+          "title": "«Погоди до лета»"
+        },
+        {
+          "time": 74.8,
+          "src": "media/slides/ch04_005.webp",
+          "title": "Колокола, а он не идёт"
+        },
+        {
+          "time": 87.16,
+          "src": "media/slides/ch04_006.webp",
+          "title": "Припадок бешенства"
+        },
+        {
+          "time": 104.16,
+          "src": "media/slides/ch04_007.webp",
+          "title": "Прогулка в сумерках"
+        },
+        {
+          "time": 117.56,
+          "src": "media/slides/ch04_008.webp",
+          "title": "Голова в дверях трактира"
+        },
+        {
+          "time": 127.52,
+          "src": "media/slides/ch04_009.webp",
+          "title": "Детям снится бука"
+        },
+        {
+          "time": 140.32,
+          "src": "media/slides/ch04_010.webp",
+          "title": "«Экспериментальная химия»"
+        },
+        {
+          "time": 168.64,
+          "src": "media/slides/ch04_011.webp",
+          "title": "Шёпот за спиной"
+        },
+        {
+          "time": 172.64,
+          "src": "media/slides/ch04_012.webp",
+          "title": "Версия «преступник»"
+        },
+        {
+          "time": 196.56,
+          "src": "media/slides/ch04_013.webp",
+          "title": "Учитель-сыщик"
+        },
+        {
+          "time": 200.56,
+          "src": "media/slides/ch04_014.webp",
+          "title": "Хитрые вопросы"
+        },
+        {
+          "time": 209.92,
+          "src": "media/slides/ch04_015.webp",
+          "title": "Версия «анархист»"
+        },
+        {
+          "time": 220.0,
+          "src": "media/slides/ch04_016.webp",
+          "title": "Сайлас и ярмарка"
+        },
+        {
+          "time": 228.2,
+          "src": "media/slides/ch04_017.webp",
+          "title": "Притча о талантах"
+        },
+        {
+          "time": 274.04,
+          "src": "media/slides/ch04_018.webp",
+          "title": "Юные шутники"
+        },
+        {
+          "time": 283.24,
+          "src": "media/slides/ch04_019.webp",
+          "title": "Школьный концерт"
+        },
+        {
+          "time": 291.32,
+          "src": "media/slides/ch04_020.webp",
+          "title": "«Оборотень!»"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 5,
+          "time": 215.42,
+          "end": 221.18,
+          "title": "Почему слухи делают его преступником: «не я боюсь, это он опасен»?"
+        },
+        {
+          "number": 42,
+          "time": 296.74,
+          "end": 312.7,
+          "title": "Зачем месяцы сжаты в абзац, а последние сутки растянуты на полкниги?"
+        },
+        {
+          "number": 44,
+          "time": 296.74,
+          "end": 312.7,
+          "title": "Что значит гимн «Когда мы лик Его узрим?»"
+        }
+      ]
+    },
+    {
+      "id": "ch05",
+      "number": 5,
+      "title": "Раздел 5. Пустой рукав",
+      "shortTitle": "Пустой рукав",
+      "duration": 325.8,
+      "audio": "media/chapters/ch05.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch05_001.webp",
+          "title": "Доктор Касс"
+        },
+        {
+          "time": 14.28,
+          "src": "media/slides/ch05_002.webp",
+          "title": "Подписной лист"
+        },
+        {
+          "time": 39.2,
+          "src": "media/slides/ch05_003.webp",
+          "title": "Хозяйка не расслышала"
+        },
+        {
+          "time": 48.32,
+          "src": "media/slides/ch05_004.webp",
+          "title": "Стук в гостиную"
+        },
+        {
+          "time": 68.48,
+          "src": "media/slides/ch05_005.webp",
+          "title": "Касс выбегает"
+        },
+        {
+          "time": 82.48,
+          "src": "media/slides/ch05_006.webp",
+          "title": "Кабинет викария"
+        },
+        {
+          "time": 86.48,
+          "src": "media/slides/ch05_007.webp",
+          "title": "«Не сумасшедший ли я?»"
+        },
+        {
+          "time": 103.92,
+          "src": "media/slides/ch05_008.webp",
+          "title": "Стакан хереса"
+        },
+        {
+          "time": 111.24,
+          "src": "media/slides/ch05_009.webp",
+          "title": "Касс рассказывает"
+        },
+        {
+          "time": 129.04,
+          "src": "media/slides/ch05_010.webp",
+          "title": "Склянки и фиалки"
+        },
+        {
+          "time": 157.0,
+          "src": "media/slides/ch05_011.webp",
+          "title": "Рецепт улетает"
+        },
+        {
+          "time": 161.72,
+          "src": "media/slides/ch05_012.webp",
+          "title": "Рецепт в огне"
+        },
+        {
+          "time": 174.8,
+          "src": "media/slides/ch05_013.webp",
+          "title": "Пустой рукав"
+        },
+        {
+          "time": 201.08,
+          "src": "media/slides/ch05_014.webp",
+          "title": "Рукав в кармане"
+        },
+        {
+          "time": 222.8,
+          "src": "media/slides/ch05_015.webp",
+          "title": "Шаг навстречу"
+        },
+        {
+          "time": 248.96,
+          "src": "media/slides/ch05_016.webp",
+          "title": "Рукав тянется к лицу"
+        },
+        {
+          "time": 259.8,
+          "src": "media/slides/ch05_017.webp",
+          "title": "Щипок за нос"
+        },
+        {
+          "time": 312.2,
+          "src": "media/slides/ch05_018.webp",
+          "title": "Викарий хохочет"
+        },
+        {
+          "time": 316.72,
+          "src": "media/slides/ch05_019.webp",
+          "title": "Удар по обшлагу"
+        },
+        {
+          "time": 321.28,
+          "src": "media/slides/ch05_020.webp",
+          "title": "«В высшей степени любопытная»"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 25,
+          "time": 26.54,
+          "end": 40.68,
+          "title": "Зачем трагедия начинается как деревенская комедия?"
+        },
+        {
+          "number": 46,
+          "time": 198.22,
+          "end": 200.76,
+          "title": "Что говорят имена и прозвища героя?"
+        }
+      ]
+    },
+    {
+      "id": "ch06",
+      "number": 6,
+      "title": "Раздел 6. Кража у викария и взбесившаяся мебель",
+      "shortTitle": "Кража у викария и взбесившаяся мебель",
+      "duration": 331.03,
+      "audio": "media/chapters/ch06.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch06_001.webp",
+          "title": "Предрассветная спальня"
+        },
+        {
+          "time": 17.68,
+          "src": "media/slides/ch06_002.webp",
+          "title": "Викарий в капоте"
+        },
+        {
+          "time": 41.4,
+          "src": "media/slides/ch06_003.webp",
+          "title": "Свеча на конторке"
+        },
+        {
+          "time": 55.84,
+          "src": "media/slides/ch06_004.webp",
+          "title": "Монеты исчезают"
+        },
+        {
+          "time": 66.24,
+          "src": "media/slides/ch06_005.webp",
+          "title": "«Сдавайся!»"
+        },
+        {
+          "time": 72.48,
+          "src": "media/slides/ch06_006.webp",
+          "title": "Обыск кабинета"
+        },
+        {
+          "time": 96.04,
+          "src": "media/slides/ch06_007.webp",
+          "title": "Дверь в сад сама открылась"
+        },
+        {
+          "time": 108.08,
+          "src": "media/slides/ch06_008.webp",
+          "title": "Растерянные супруги на рассвете"
+        },
+        {
+          "time": 120.44,
+          "src": "media/slides/ch06_009.webp",
+          "title": "В погребе гостиницы"
+        },
+        {
+          "time": 145.24,
+          "src": "media/slides/ch06_010.webp",
+          "title": "Пустая комната"
+        },
+        {
+          "time": 169.12,
+          "src": "media/slides/ch06_011.webp",
+          "title": "Холодные простыни"
+        },
+        {
+          "time": 179.32,
+          "src": "media/slides/ch06_012.webp",
+          "title": "Простыни прыгают"
+        },
+        {
+          "time": 190.0,
+          "src": "media/slides/ch06_013.webp",
+          "title": "Стул идёт в атаку"
+        },
+        {
+          "time": 208.56,
+          "src": "media/slides/ch06_014.webp",
+          "title": "Танец мебели"
+        },
+        {
+          "time": 219.52,
+          "src": "media/slides/ch06_015.webp",
+          "title": "Хозяйка в слезах"
+        },
+        {
+          "time": 246.6,
+          "src": "media/slides/ch06_016.webp",
+          "title": "Кресло матушки"
+        },
+        {
+          "time": 255.96,
+          "src": "media/slides/ch06_017.webp",
+          "title": "Совет кузнеца"
+        },
+        {
+          "time": 282.36,
+          "src": "media/slides/ch06_018.webp",
+          "title": "Незнакомец спускается"
+        },
+        {
+          "time": 291.52,
+          "src": "media/slides/ch06_019.webp",
+          "title": "«Глядите!»"
+        },
+        {
+          "time": 310.88,
+          "src": "media/slides/ch06_020.webp",
+          "title": "«Убирайся к чёрту!»"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 6,
+          "time": 30.0,
+          "end": 36.9,
+          "title": "Почему хозяйка смеет спросить «откуда у вас деньги»?"
+        },
+        {
+          "number": 39,
+          "time": 214.32,
+          "end": 219.5,
+          "title": "Почему тело выдаёт невидимку?"
+        }
+      ]
+    },
+    {
+      "id": "ch07",
+      "number": 7,
+      "title": "Раздел 7. Незнакомец разоблачён",
+      "shortTitle": "Незнакомец разоблачён",
+      "duration": 333.41,
+      "audio": "media/chapters/ch07.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch07_001.webp",
+          "title": "Запертая гостиная"
+        },
+        {
+          "time": 29.0,
+          "src": "media/slides/ch07_002.webp",
+          "title": "Холл и Уоджерс идут к судье"
+        },
+        {
+          "time": 33.0,
+          "src": "media/slides/ch07_003.webp",
+          "title": "Любопытные у окна"
+        },
+        {
+          "time": 49.4,
+          "src": "media/slides/ch07_004.webp",
+          "title": "Деревенский праздник"
+        },
+        {
+          "time": 65.48,
+          "src": "media/slides/ch07_005.webp",
+          "title": "Голодный в полумраке"
+        },
+        {
+          "time": 86.56,
+          "src": "media/slides/ch07_006.webp",
+          "title": "«Миссис Холл!»"
+        },
+        {
+          "time": 97.88,
+          "src": "media/slides/ch07_007.webp",
+          "title": "Счёт на подносе"
+        },
+        {
+          "time": 112.6,
+          "src": "media/slides/ch07_008.webp",
+          "title": "«Воздухом, что ли, я питаюсь?»"
+        },
+        {
+          "time": 136.04,
+          "src": "media/slides/ch07_009.webp",
+          "title": "Голос из-за прилавка"
+        },
+        {
+          "time": 144.48,
+          "src": "media/slides/ch07_010.webp",
+          "title": "«Никакая я вам не голубушка»"
+        },
+        {
+          "time": 188.28,
+          "src": "media/slides/ch07_011.webp",
+          "title": "«Мои жильцы входят через двери»"
+        },
+        {
+          "time": 196.76,
+          "src": "media/slides/ch07_012.webp",
+          "title": "«Стойте!»"
+        },
+        {
+          "time": 224.24,
+          "src": "media/slides/ch07_013.webp",
+          "title": "Нос на ладони"
+        },
+        {
+          "time": 234.92,
+          "src": "media/slides/ch07_014.webp",
+          "title": "Нос падает"
+        },
+        {
+          "time": 238.92,
+          "src": "media/slides/ch07_015.webp",
+          "title": "Срывает бинты"
+        },
+        {
+          "time": 261.96,
+          "src": "media/slides/ch07_016.webp",
+          "title": "Пустота над воротником"
+        },
+        {
+          "time": 274.64,
+          "src": "media/slides/ch07_017.webp",
+          "title": "Все бегут"
+        },
+        {
+          "time": 282.08,
+          "src": "media/slides/ch07_018.webp",
+          "title": "Милли и безголовый"
+        },
+        {
+          "time": 288.24,
+          "src": "media/slides/ch07_019.webp",
+          "title": "Толпа сбегается"
+        },
+        {
+          "time": 299.56,
+          "src": "media/slides/ch07_020.webp",
+          "title": "«Безголовый!»"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 6,
+          "time": 103.43,
+          "end": 106.17,
+          "title": "Почему хозяйка смеет спросить «откуда у вас деньги»?"
+        },
+        {
+          "number": 29,
+          "time": 316.79,
+          "end": 333.25,
+          "title": "Почему герои принимают свои главные решения?"
+        }
+      ]
+    },
+    {
+      "id": "ch08",
+      "number": 8,
+      "title": "Раздел 8. Арест, которого не было",
+      "shortTitle": "Арест, которого не было",
+      "duration": 358.4,
+      "audio": "media/chapters/ch08.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch08_001.webp",
+          "title": "Процессия с приказом"
+        },
+        {
+          "time": 27.92,
+          "src": "media/slides/ch08_002.webp",
+          "title": "Безголовый с хлебом и сыром"
+        },
+        {
+          "time": 41.08,
+          "src": "media/slides/ch08_003.webp",
+          "title": "«Насчёт головы в приказе…»"
+        },
+        {
+          "time": 58.64,
+          "src": "media/slides/ch08_004.webp",
+          "title": "Перчатка в лицо"
+        },
+        {
+          "time": 67.0,
+          "src": "media/slides/ch08_005.webp",
+          "title": "Схватка на полу"
+        },
+        {
+          "time": 75.88,
+          "src": "media/slides/ch08_006.webp",
+          "title": "«Сдаюсь!»"
+        },
+        {
+          "time": 98.4,
+          "src": "media/slides/ch08_007.webp",
+          "title": "Пуговицы сами расстёгиваются"
+        },
+        {
+          "time": 109.72,
+          "src": "media/slides/ch08_008.webp",
+          "title": "«Пустая одежда!»"
+        },
+        {
+          "time": 127.64,
+          "src": "media/slides/ch08_009.webp",
+          "title": "«Я весь тут»"
+        },
+        {
+          "time": 152.88,
+          "src": "media/slides/ch08_010.webp",
+          "title": "Приказ есть приказ"
+        },
+        {
+          "time": 176.76,
+          "src": "media/slides/ch08_011.webp",
+          "title": "Одежда летит под стол"
+        },
+        {
+          "time": 189.08,
+          "src": "media/slides/ch08_012.webp",
+          "title": "Пустой жилет в руках"
+        },
+        {
+          "time": 204.44,
+          "src": "media/slides/ch08_013.webp",
+          "title": "Рубашка снимается сама"
+        },
+        {
+          "time": 215.2,
+          "src": "media/slides/ch08_014.webp",
+          "title": "Вавилонское столпотворение"
+        },
+        {
+          "time": 235.32,
+          "src": "media/slides/ch08_015.webp",
+          "title": "Поединок с пустотой"
+        },
+        {
+          "time": 243.56,
+          "src": "media/slides/ch08_016.webp",
+          "title": "Падение с крыльца"
+        },
+        {
+          "time": 264.2,
+          "src": "media/slides/ch08_017.webp",
+          "title": "Паника"
+        },
+        {
+          "time": 268.96,
+          "src": "media/slides/ch08_018.webp",
+          "title": "Констебль лежит"
+        },
+        {
+          "time": 314.36,
+          "src": "media/slides/ch08_019.webp",
+          "title": "Натуралист на дюне"
+        },
+        {
+          "time": 321.04,
+          "src": "media/slides/ch08_020.webp",
+          "title": "Голос из пустоты"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 3,
+          "time": 120.26,
+          "end": 122.26,
+          "title": "Кому принадлежит человек: почему его не оставят в покое?"
+        },
+        {
+          "number": 40,
+          "time": 274.44,
+          "end": 289.82,
+          "title": "На какие роли распадается толпа?"
+        },
+        {
+          "number": 46,
+          "time": 290.48,
+          "end": 311.46,
+          "title": "Что говорят имена и прозвища героя?"
+        }
+      ]
+    },
+    {
+      "id": "ch09",
+      "number": 9,
+      "title": "Раздел 9. Мистер Томас Марвел",
+      "shortTitle": "Мистер Томас Марвел",
+      "duration": 319.84,
+      "audio": "media/chapters/ch09.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch09_001.webp",
+          "title": "Мистер Томас Марвел"
+        },
+        {
+          "time": 29.88,
+          "src": "media/slides/ch09_002.webp",
+          "title": "Ноги в канаве"
+        },
+        {
+          "time": 55.36,
+          "src": "media/slides/ch09_003.webp",
+          "title": "Четыре сапога"
+        },
+        {
+          "time": 62.28,
+          "src": "media/slides/ch09_004.webp",
+          "title": "Разговор с голосом"
+        },
+        {
+          "time": 88.92,
+          "src": "media/slides/ch09_005.webp",
+          "title": "Никого нет"
+        },
+        {
+          "time": 107.04,
+          "src": "media/slides/ch09_006.webp",
+          "title": "На четвереньках"
+        },
+        {
+          "time": 111.04,
+          "src": "media/slides/ch09_007.webp",
+          "title": "«Всё это водка»"
+        },
+        {
+          "time": 115.04,
+          "src": "media/slides/ch09_008.webp",
+          "title": "Встряхнули за шиворот"
+        },
+        {
+          "time": 130.56,
+          "src": "media/slides/ch09_009.webp",
+          "title": "Камень в воздухе"
+        },
+        {
+          "time": 134.56,
+          "src": "media/slides/ch09_010.webp",
+          "title": "По голым пальцам"
+        },
+        {
+          "time": 139.8,
+          "src": "media/slides/ch09_011.webp",
+          "title": "Споткнулся о пустоту"
+        },
+        {
+          "time": 160.64,
+          "src": "media/slides/ch09_012.webp",
+          "title": "«Я сдаюсь»"
+        },
+        {
+          "time": 167.2,
+          "src": "media/slides/ch09_013.webp",
+          "title": "«Я один воздух»"
+        },
+        {
+          "time": 183.8,
+          "src": "media/slides/ch09_014.webp",
+          "title": "Невидимая рука"
+        },
+        {
+          "time": 187.8,
+          "src": "media/slides/ch09_015.webp",
+          "title": "Борода, которой нет"
+        },
+        {
+          "time": 203.92,
+          "src": "media/slides/ch09_016.webp",
+          "title": "Хлеб и сыр в пустоте"
+        },
+        {
+          "time": 239.36,
+          "src": "media/slides/ch09_017.webp",
+          "title": "«Такой же отверженный»"
+        },
+        {
+          "time": 279.6,
+          "src": "media/slides/ch09_018.webp",
+          "title": "Чихание из пустоты"
+        },
+        {
+          "time": 286.56,
+          "src": "media/slides/ch09_019.webp",
+          "title": "Удар по плечу"
+        },
+        {
+          "time": 299.72,
+          "src": "media/slides/ch09_020.webp",
+          "title": "«Всё сделаю»"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 38,
+          "time": 164.88,
+          "end": 167.2,
+          "title": "Марвел — трусливый дурак или стратег выживания?"
+        },
+        {
+          "number": 39,
+          "time": 209.94,
+          "end": 219.88,
+          "title": "Почему тело выдаёт невидимку?"
+        }
+      ]
+    },
+    {
+      "id": "ch10",
+      "number": 10,
+      "title": "Раздел 10. Дневник с шифром",
+      "shortTitle": "Дневник с шифром",
+      "duration": 350.79,
+      "audio": "media/chapters/ch10.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch10_001.webp",
+          "title": "Скептики"
+        },
+        {
+          "time": 18.04,
+          "src": "media/slides/ch10_002.webp",
+          "title": "Кузнец-крепость"
+        },
+        {
+          "time": 49.28,
+          "src": "media/slides/ch10_003.webp",
+          "title": "Праздник продолжается"
+        },
+        {
+          "time": 58.72,
+          "src": "media/slides/ch10_004.webp",
+          "title": "Флетчер белит потолок"
+        },
+        {
+          "time": 64.36,
+          "src": "media/slides/ch10_005.webp",
+          "title": "Чужак входит в деревню"
+        },
+        {
+          "time": 82.44,
+          "src": "media/slides/ch10_006.webp",
+          "title": "Колебания у крыльца"
+        },
+        {
+          "time": 94.68,
+          "src": "media/slides/ch10_007.webp",
+          "title": "Трубка у ворот"
+        },
+        {
+          "time": 104.6,
+          "src": "media/slides/ch10_008.webp",
+          "title": "Хакстер следит"
+        },
+        {
+          "time": 109.52,
+          "src": "media/slides/ch10_009.webp",
+          "title": "Касс и Бантинг над вещами"
+        },
+        {
+          "time": 118.72,
+          "src": "media/slides/ch10_010.webp",
+          "title": "Три тома"
+        },
+        {
+          "time": 152.4,
+          "src": "media/slides/ch10_011.webp",
+          "title": "Викарий протирает очки"
+        },
+        {
+          "time": 179.64,
+          "src": "media/slides/ch10_012.webp",
+          "title": "«Распивочная?»"
+        },
+        {
+          "time": 206.16,
+          "src": "media/slides/ch10_013.webp",
+          "title": "Дверь на ключ"
+        },
+        {
+          "time": 214.72,
+          "src": "media/slides/ch10_014.webp",
+          "title": "Спор о фокусах"
+        },
+        {
+          "time": 233.92,
+          "src": "media/slides/ch10_015.webp",
+          "title": "Греческий алфавит"
+        },
+        {
+          "time": 242.4,
+          "src": "media/slides/ch10_016.webp",
+          "title": "Невидимая рука на затылке"
+        },
+        {
+          "time": 265.0,
+          "src": "media/slides/ch10_017.webp",
+          "title": "Два подбородка о стол"
+        },
+        {
+          "time": 305.2,
+          "src": "media/slides/ch10_018.webp",
+          "title": "Обещание"
+        },
+        {
+          "time": 312.72,
+          "src": "media/slides/ch10_019.webp",
+          "title": "Кочерга у носа"
+        },
+        {
+          "time": 319.28,
+          "src": "media/slides/ch10_020.webp",
+          "title": "«Мне нужно платье»"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 3,
+          "time": 144.92,
+          "end": 153.38,
+          "title": "Кому принадлежит человек: почему его не оставят в покое?"
+        },
+        {
+          "number": 7,
+          "time": 256.34,
+          "end": 258.26,
+          "title": "Правда ли Гриффин «очень сожалеет» и почему Марвел сбегает?"
+        },
+        {
+          "number": 41,
+          "time": 281.82,
+          "end": 285.78,
+          "title": "Почему пустоту видят «пегой»: как работают ложные гипотезы?"
+        }
+      ]
+    },
+    {
+      "id": "ch11",
+      "number": 11,
+      "title": "Раздел 11. Невидимка выходит из себя",
+      "shortTitle": "Невидимка выходит из себя",
+      "duration": 334.1,
+      "audio": "media/chapters/ch11.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch11_001.webp",
+          "title": "Подслушивают"
+        },
+        {
+          "time": 25.88,
+          "src": "media/slides/ch11_002.webp",
+          "title": "«Со-вер-ше-енно…»"
+        },
+        {
+          "time": 69.76,
+          "src": "media/slides/ch11_003.webp",
+          "title": "Хозяйка за прилавком"
+        },
+        {
+          "time": 84.16,
+          "src": "media/slides/ch11_004.webp",
+          "title": "Хакстер кричит «Караул!»"
+        },
+        {
+          "time": 96.84,
+          "src": "media/slides/ch11_005.webp",
+          "title": "Полёт Хакстера"
+        },
+        {
+          "time": 105.56,
+          "src": "media/slides/ch11_006.webp",
+          "title": "Погоня за Марвелом"
+        },
+        {
+          "time": 116.84,
+          "src": "media/slides/ch11_007.webp",
+          "title": "Подножки"
+        },
+        {
+          "time": 133.52,
+          "src": "media/slides/ch11_008.webp",
+          "title": "Куча упавших"
+        },
+        {
+          "time": 141.04,
+          "src": "media/slides/ch11_009.webp",
+          "title": "Касс в юбочке"
+        },
+        {
+          "time": 158.16,
+          "src": "media/slides/ch11_010.webp",
+          "title": "«Пока узел при нём!»"
+        },
+        {
+          "time": 165.72,
+          "src": "media/slides/ch11_011.webp",
+          "title": "Отступление"
+        },
+        {
+          "time": 199.0,
+          "src": "media/slides/ch11_012.webp",
+          "title": "Викарий в коврике"
+        },
+        {
+          "time": 203.96,
+          "src": "media/slides/ch11_013.webp",
+          "title": "Бегство викария"
+        },
+        {
+          "time": 239.0,
+          "src": "media/slides/ch11_014.webp",
+          "title": "Улица в смятении"
+        },
+        {
+          "time": 255.76,
+          "src": "media/slides/ch11_015.webp",
+          "title": "Опустевший праздник"
+        },
+        {
+          "time": 263.36,
+          "src": "media/slides/ch11_016.webp",
+          "title": "Глаз в щели"
+        },
+        {
+          "time": 272.92,
+          "src": "media/slides/ch11_017.webp",
+          "title": "Окна гостиницы"
+        },
+        {
+          "time": 278.76,
+          "src": "media/slides/ch11_018.webp",
+          "title": "Фонарь в окне"
+        },
+        {
+          "time": 284.6,
+          "src": "media/slides/ch11_019.webp",
+          "title": "Обрезанный провод"
+        },
+        {
+          "time": 299.68,
+          "src": "media/slides/ch11_020.webp",
+          "title": "Пустынный Айпинг"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 25,
+          "time": 211.87,
+          "end": 217.03,
+          "title": "Зачем трагедия начинается как деревенская комедия?"
+        },
+        {
+          "number": 37,
+          "time": 281.65,
+          "end": 284.29,
+          "title": "Почему Гриффин проигрывает информационную войну?"
+        }
+      ]
+    },
+    {
+      "id": "ch12",
+      "number": 12,
+      "title": "Раздел 12. Плохое орудие",
+      "shortTitle": "Плохое орудие",
+      "duration": 362.35,
+      "audio": "media/chapters/ch12.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch12_001.webp",
+          "title": "Сумерки на дороге"
+        },
+        {
+          "time": 24.96,
+          "src": "media/slides/ch12_002.webp",
+          "title": "Невидимая рука на плече"
+        },
+        {
+          "time": 32.6,
+          "src": "media/slides/ch12_003.webp",
+          "title": "«Я тебя убью!»"
+        },
+        {
+          "time": 71.28,
+          "src": "media/slides/ch12_004.webp",
+          "title": "«Не роняй книг!»"
+        },
+        {
+          "time": 91.44,
+          "src": "media/slides/ch12_005.webp",
+          "title": "«Сердце у меня слабое»"
+        },
+        {
+          "time": 123.8,
+          "src": "media/slides/ch12_006.webp",
+          "title": "Выкрученная рука"
+        },
+        {
+          "time": 128.28,
+          "src": "media/slides/ch12_007.webp",
+          "title": "Огни деревни"
+        },
+        {
+          "time": 134.16,
+          "src": "media/slides/ch12_008.webp",
+          "title": "Через деревню"
+        },
+        {
+          "time": 155.56,
+          "src": "media/slides/ch12_009.webp",
+          "title": "Утро в Порт-Стоу"
+        },
+        {
+          "time": 174.56,
+          "src": "media/slides/ch12_010.webp",
+          "title": "Брошенный узел"
+        },
+        {
+          "time": 192.96,
+          "src": "media/slides/ch12_011.webp",
+          "title": "Звон монет"
+        },
+        {
+          "time": 202.36,
+          "src": "media/slides/ch12_012.webp",
+          "title": "Матрос с газетой"
+        },
+        {
+          "time": 225.88,
+          "src": "media/slides/ch12_013.webp",
+          "title": "«За-ме-чательное событие»"
+        },
+        {
+          "time": 272.4,
+          "src": "media/slides/ch12_014.webp",
+          "title": "Рыщет по округе"
+        },
+        {
+          "time": 289.92,
+          "src": "media/slides/ch12_015.webp",
+          "title": "«Из частных рук»"
+        },
+        {
+          "time": 300.2,
+          "src": "media/slides/ch12_016.webp",
+          "title": "«Зуб!»"
+        },
+        {
+          "time": 312.88,
+          "src": "media/slides/ch12_017.webp",
+          "title": "«Враки!»"
+        },
+        {
+          "time": 324.92,
+          "src": "media/slides/ch12_018.webp",
+          "title": "Матрос в ярости"
+        },
+        {
+          "time": 333.24,
+          "src": "media/slides/ch12_019.webp",
+          "title": "Судорожная походка"
+        },
+        {
+          "time": 340.56,
+          "src": "media/slides/ch12_020.webp",
+          "title": "«В листке ведь написано!»"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 37,
+          "time": 80.1,
+          "end": 83.88,
+          "title": "Почему Гриффин проигрывает информационную войну?"
+        },
+        {
+          "number": 38,
+          "time": 140.52,
+          "end": 156.14,
+          "title": "Марвел — трусливый дурак или стратег выживания?"
+        }
+      ]
+    },
+    {
+      "id": "ch13",
+      "number": 13,
+      "title": "Раздел 13. Беглец и «Весёлые игроки»",
+      "shortTitle": "Беглец и «Весёлые игроки»",
+      "duration": 350.85,
+      "audio": "media/chapters/ch13.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch13_001.webp",
+          "title": "Монеты вдоль стены"
+        },
+        {
+          "time": 10.76,
+          "src": "media/slides/ch13_002.webp",
+          "title": "Сбит с ног"
+        },
+        {
+          "time": 33.08,
+          "src": "media/slides/ch13_003.webp",
+          "title": "Деньги из касс"
+        },
+        {
+          "time": 51.24,
+          "src": "media/slides/ch13_004.webp",
+          "title": "Полные карманы"
+        },
+        {
+          "time": 67.44,
+          "src": "media/slides/ch13_005.webp",
+          "title": "Бельведер на холме"
+        },
+        {
+          "time": 79.88,
+          "src": "media/slides/ch13_006.webp",
+          "title": "Кабинет Кемпа"
+        },
+        {
+          "time": 96.56,
+          "src": "media/slides/ch13_007.webp",
+          "title": "Доктор Кемп"
+        },
+        {
+          "time": 116.0,
+          "src": "media/slides/ch13_008.webp",
+          "title": "Фигурка на склоне"
+        },
+        {
+          "time": 139.44,
+          "src": "media/slides/ch13_009.webp",
+          "title": "«Ослы!»"
+        },
+        {
+          "time": 173.2,
+          "src": "media/slides/ch13_010.webp",
+          "title": "Ужас вблизи"
+        },
+        {
+          "time": 188.36,
+          "src": "media/slides/ch13_011.webp",
+          "title": "Собака и ветер"
+        },
+        {
+          "time": 199.92,
+          "src": "media/slides/ch13_012.webp",
+          "title": "Страх бежит впереди"
+        },
+        {
+          "time": 216.08,
+          "src": "media/slides/ch13_013.webp",
+          "title": "«Весёлые игроки»"
+        },
+        {
+          "time": 231.08,
+          "src": "media/slides/ch13_014.webp",
+          "title": "Марвел врывается"
+        },
+        {
+          "time": 245.08,
+          "src": "media/slides/ch13_015.webp",
+          "title": "За прилавок"
+        },
+        {
+          "time": 250.16,
+          "src": "media/slides/ch13_016.webp",
+          "title": "Окно вдребезги"
+        },
+        {
+          "time": 259.52,
+          "src": "media/slides/ch13_017.webp",
+          "title": "Американец с револьвером"
+        },
+        {
+          "time": 288.52,
+          "src": "media/slides/ch13_018.webp",
+          "title": "Марвела тащат"
+        },
+        {
+          "time": 294.72,
+          "src": "media/slides/ch13_019.webp",
+          "title": "Схватка с пустотой"
+        },
+        {
+          "time": 320.96,
+          "src": "media/slides/ch13_020.webp",
+          "title": "Пять выстрелов"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 36,
+          "time": 24.47,
+          "end": 29.57,
+          "title": "Зачем в романе о невидимке столько запертых дверей?"
+        },
+        {
+          "number": 40,
+          "time": 151.77,
+          "end": 168.51,
+          "title": "На какие роли распадается толпа?"
+        },
+        {
+          "number": 43,
+          "time": 334.55,
+          "end": 350.43,
+          "title": "Почему в романе о гениальном физике так тщательно считают деньги?"
+        }
+      ]
+    },
+    {
+      "id": "ch14",
+      "number": 14,
+      "title": "Раздел 14. Посетитель доктора Кемпа",
+      "shortTitle": "Посетитель доктора Кемпа",
+      "duration": 340.52,
+      "audio": "media/chapters/ch14.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch14_001.webp",
+          "title": "Выстрелы в ночи"
+        },
+        {
+          "time": 10.12,
+          "src": "media/slides/ch14_002.webp",
+          "title": "Ночной город из окна"
+        },
+        {
+          "time": 33.28,
+          "src": "media/slides/ch14_003.webp",
+          "title": "Шальной звонок"
+        },
+        {
+          "time": 57.4,
+          "src": "media/slides/ch14_004.webp",
+          "title": "Пятнышко на линолеуме"
+        },
+        {
+          "time": 73.6,
+          "src": "media/slides/ch14_005.webp",
+          "title": "Ручка двери"
+        },
+        {
+          "time": 87.04,
+          "src": "media/slides/ch14_006.webp",
+          "title": "Смятая постель"
+        },
+        {
+          "time": 110.96,
+          "src": "media/slides/ch14_007.webp",
+          "title": "Бинт в воздухе"
+        },
+        {
+          "time": 136.6,
+          "src": "media/slides/ch14_008.webp",
+          "title": "«Я — Невидимый»"
+        },
+        {
+          "time": 143.2,
+          "src": "media/slides/ch14_009.webp",
+          "title": "Борьба на кровати"
+        },
+        {
+          "time": 169.24,
+          "src": "media/slides/ch14_010.webp",
+          "title": "Гриффин в студенчестве"
+        },
+        {
+          "time": 212.68,
+          "src": "media/slides/ch14_011.webp",
+          "title": "Кресло у камина"
+        },
+        {
+          "time": 220.0,
+          "src": "media/slides/ch14_012.webp",
+          "title": "Стакан в воздухе"
+        },
+        {
+          "time": 237.72,
+          "src": "media/slides/ch14_013.webp",
+          "title": "Халат застёгивается"
+        },
+        {
+          "time": 243.08,
+          "src": "media/slides/ch14_014.webp",
+          "title": "Котлета повисла"
+        },
+        {
+          "time": 264.64,
+          "src": "media/slides/ch14_015.webp",
+          "title": "Слепок из дыма"
+        },
+        {
+          "time": 271.56,
+          "src": "media/slides/ch14_016.webp",
+          "title": "Старые знакомые"
+        },
+        {
+          "time": 278.92,
+          "src": "media/slides/ch14_017.webp",
+          "title": "«Будем работать вместе?»"
+        },
+        {
+          "time": 284.88,
+          "src": "media/slides/ch14_018.webp",
+          "title": "Лихорадка"
+        },
+        {
+          "time": 309.88,
+          "src": "media/slides/ch14_019.webp",
+          "title": "«Пойманным моими ближними»"
+        },
+        {
+          "time": 319.24,
+          "src": "media/slides/ch14_020.webp",
+          "title": "Кулак по столу"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 8,
+          "time": 164.77,
+          "end": 166.63,
+          "title": "Чем Кемп отличается от Гриффина: два типа учёных?"
+        },
+        {
+          "number": 28,
+          "time": 180.97,
+          "end": 196.55,
+          "title": "Что значат альбинизм Гриффина и смерть его отца?"
+        },
+        {
+          "number": 46,
+          "time": 324.17,
+          "end": 340.05,
+          "title": "Что говорят имена и прозвища героя?"
+        }
+      ]
+    },
+    {
+      "id": "ch15",
+      "number": 15,
+      "title": "Раздел 15. Невидимка спит",
+      "shortTitle": "Невидимка спит",
+      "duration": 316.91,
+      "audio": "media/chapters/ch15.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch15_001.webp",
+          "title": "Проверка окон"
+        },
+        {
+          "time": 18.0,
+          "src": "media/slides/ch15_002.webp",
+          "title": "Зевок у камина"
+        },
+        {
+          "time": 50.96,
+          "src": "media/slides/ch15_003.webp",
+          "title": "Рукопожатие с пустотой"
+        },
+        {
+          "time": 56.8,
+          "src": "media/slides/ch15_004.webp",
+          "title": "«Никаких попыток!»"
+        },
+        {
+          "time": 72.2,
+          "src": "media/slides/ch15_005.webp",
+          "title": "Щелчок ключа"
+        },
+        {
+          "time": 89.68,
+          "src": "media/slides/ch15_006.webp",
+          "title": "Шаги по столовой"
+        },
+        {
+          "time": 101.56,
+          "src": "media/slides/ch15_007.webp",
+          "title": "Невидимые существа моря"
+        },
+        {
+          "time": 114.32,
+          "src": "media/slides/ch15_008.webp",
+          "title": "Стекло и блики"
+        },
+        {
+          "time": 121.92,
+          "src": "media/slides/ch15_009.webp",
+          "title": "Приёмная с газетами"
+        },
+        {
+          "time": 144.92,
+          "src": "media/slides/ch15_010.webp",
+          "title": "Два столбца"
+        },
+        {
+          "time": 178.0,
+          "src": "media/slides/ch15_011.webp",
+          "title": "На хирургическом диване"
+        },
+        {
+          "time": 183.8,
+          "src": "media/slides/ch15_012.webp",
+          "title": "Рассвет и сигарный дым"
+        },
+        {
+          "time": 187.8,
+          "src": "media/slides/ch15_013.webp",
+          "title": "Сонные слуги"
+        },
+        {
+          "time": 192.0,
+          "src": "media/slides/ch15_014.webp",
+          "title": "Завтрак на двоих"
+        },
+        {
+          "time": 196.96,
+          "src": "media/slides/ch15_015.webp",
+          "title": "Утренние газеты"
+        },
+        {
+          "time": 225.8,
+          "src": "media/slides/ch15_016.webp",
+          "title": "Горничная бежит за газетами"
+        },
+        {
+          "time": 259.2,
+          "src": "media/slides/ch15_017.webp",
+          "title": "Сомнение"
+        },
+        {
+          "time": 269.92,
+          "src": "media/slides/ch15_018.webp",
+          "title": "Разорванная записка"
+        },
+        {
+          "time": 279.56,
+          "src": "media/slides/ch15_019.webp",
+          "title": "Конверт"
+        },
+        {
+          "time": 289.48,
+          "src": "media/slides/ch15_020.webp",
+          "title": "Грохот наверху"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 29,
+          "time": 63.75,
+          "end": 65.93,
+          "title": "Почему герои принимают свои главные решения?"
+        },
+        {
+          "number": 37,
+          "time": 232.57,
+          "end": 248.03,
+          "title": "Почему Гриффин проигрывает информационную войну?"
+        }
+      ]
+    },
+    {
+      "id": "ch16",
+      "number": 16,
+      "title": "Раздел 16. Некоторые первые принципы",
+      "shortTitle": "Некоторые первые принципы",
+      "duration": 325.1,
+      "audio": "media/chapters/ch16.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch16_001.webp",
+          "title": "Осколки стакана"
+        },
+        {
+          "time": 31.36,
+          "src": "media/slides/ch16_002.webp",
+          "title": "Завтрак в бельведере"
+        },
+        {
+          "time": 46.92,
+          "src": "media/slides/ch16_003.webp",
+          "title": "Провинциальный колледж"
+        },
+        {
+          "time": 52.24,
+          "src": "media/slides/ch16_004.webp",
+          "title": "Пленённый светом"
+        },
+        {
+          "time": 73.92,
+          "src": "media/slides/ch16_005.webp",
+          "title": "Работа как каторга"
+        },
+        {
+          "time": 106.28,
+          "src": "media/slides/ch16_006.webp",
+          "title": "Стекло в воде"
+        },
+        {
+          "time": 110.28,
+          "src": "media/slides/ch16_007.webp",
+          "title": "Порошок исчезает"
+        },
+        {
+          "time": 134.88,
+          "src": "media/slides/ch16_008.webp",
+          "title": "Промасленная бумага"
+        },
+        {
+          "time": 145.92,
+          "src": "media/slides/ch16_009.webp",
+          "title": "Как немногое делает нас видимыми"
+        },
+        {
+          "time": 157.12,
+          "src": "media/slides/ch16_010.webp",
+          "title": "Медузы"
+        },
+        {
+          "time": 162.12,
+          "src": "media/slides/ch16_011.webp",
+          "title": "Профессор-соглядатай"
+        },
+        {
+          "time": 181.0,
+          "src": "media/slides/ch16_012.webp",
+          "title": "Кровь становится бесцветной"
+        },
+        {
+          "time": 196.6,
+          "src": "media/slides/ch16_013.webp",
+          "title": "Студенты мешают"
+        },
+        {
+          "time": 219.44,
+          "src": "media/slides/ch16_014.webp",
+          "title": "Ночь озарения"
+        },
+        {
+          "time": 230.56,
+          "src": "media/slides/ch16_015.webp",
+          "title": "Великолепное видение"
+        },
+        {
+          "time": 247.12,
+          "src": "media/slides/ch16_016.webp",
+          "title": "Убогий демонстратор"
+        },
+        {
+          "time": 259.48,
+          "src": "media/slides/ch16_017.webp",
+          "title": "Горы трудностей"
+        },
+        {
+          "time": 263.48,
+          "src": "media/slides/ch16_018.webp",
+          "title": "«Когда же вы издадите?»"
+        },
+        {
+          "time": 278.92,
+          "src": "media/slides/ch16_019.webp",
+          "title": "Пустой кошелёк"
+        },
+        {
+          "time": 282.92,
+          "src": "media/slides/ch16_020.webp",
+          "title": "«Я обокрал отца»"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 9,
+          "time": 224.34,
+          "end": 226.32,
+          "title": "Зачем Уэллс отдал гениальное открытие психопату?"
+        },
+        {
+          "number": 10,
+          "time": 291.88,
+          "end": 307.12,
+          "title": "Совместимы ли таинственность и свобода?"
+        }
+      ]
+    },
+    {
+      "id": "ch17",
+      "number": 17,
+      "title": "Раздел 17. Похороны отца и белая кошка",
+      "shortTitle": "Похороны отца и белая кошка",
+      "duration": 305.96,
+      "audio": "media/chapters/ch17.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch17_001.webp",
+          "title": "Кемп заслоняет окно"
+        },
+        {
+          "time": 22.32,
+          "src": "media/slides/ch17_002.webp",
+          "title": "Комната у Портленд-стрит"
+        },
+        {
+          "time": 42.6,
+          "src": "media/slides/ch17_003.webp",
+          "title": "Промёрзший косогор"
+        },
+        {
+          "time": 46.6,
+          "src": "media/slides/ch17_004.webp",
+          "title": "Старичок-священник"
+        },
+        {
+          "time": 58.64,
+          "src": "media/slides/ch17_005.webp",
+          "title": "Отчуждённость"
+        },
+        {
+          "time": 87.0,
+          "src": "media/slides/ch17_006.webp",
+          "title": "Встреча с девушкой"
+        },
+        {
+          "time": 120.24,
+          "src": "media/slides/ch17_007.webp",
+          "title": "Возвращение к аппарату"
+        },
+        {
+          "time": 133.44,
+          "src": "media/slides/ch17_008.webp",
+          "title": "Две светящиеся точки"
+        },
+        {
+          "time": 149.32,
+          "src": "media/slides/ch17_009.webp",
+          "title": "Лоскуток тает"
+        },
+        {
+          "time": 160.36,
+          "src": "media/slides/ch17_010.webp",
+          "title": "Рука в пустоте"
+        },
+        {
+          "time": 171.72,
+          "src": "media/slides/ch17_011.webp",
+          "title": "Кошка на трубе"
+        },
+        {
+          "time": 179.76,
+          "src": "media/slides/ch17_012.webp",
+          "title": "Молоко и масло"
+        },
+        {
+          "time": 209.08,
+          "src": "media/slides/ch17_013.webp",
+          "title": "Старуха за дверью"
+        },
+        {
+          "time": 226.12,
+          "src": "media/slides/ch17_014.webp",
+          "title": "«Здесь нет»"
+        },
+        {
+          "time": 230.12,
+          "src": "media/slides/ch17_015.webp",
+          "title": "Подушка на аппарате"
+        },
+        {
+          "time": 246.08,
+          "src": "media/slides/ch17_016.webp",
+          "title": "Два зелёных глаза"
+        },
+        {
+          "time": 251.76,
+          "src": "media/slides/ch17_017.webp",
+          "title": "Окно в ночь"
+        },
+        {
+          "time": 264.72,
+          "src": "media/slides/ch17_018.webp",
+          "title": "Толпа у решётки"
+        },
+        {
+          "time": 286.84,
+          "src": "media/slides/ch17_019.webp",
+          "title": "Учёный-популяризатор"
+        },
+        {
+          "time": 297.44,
+          "src": "media/slides/ch17_020.webp",
+          "title": "Глаз и свет"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 28,
+          "time": 66.78,
+          "end": 68.64,
+          "title": "Что значат альбинизм Гриффина и смерть его отца?"
+        },
+        {
+          "number": 30,
+          "time": 98.28,
+          "end": 103.84,
+          "title": "Есть ли у Гриффина сакральное?"
+        },
+        {
+          "number": 35,
+          "time": 103.6,
+          "end": 119.64,
+          "title": "Как лондонская предыстория меняет оценку Гриффина?"
+        },
+        {
+          "number": 45,
+          "time": 271.84,
+          "end": 286.12,
+          "title": "Почему в мире книги нет семьи, а первая жертва бегства — ребёнок?"
+        }
+      ]
+    },
+    {
+      "id": "ch18",
+      "number": 18,
+      "title": "Раздел 18. Превращение",
+      "shortTitle": "Превращение",
+      "duration": 348.37,
+      "audio": "media/chapters/ch18.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch18_001.webp",
+          "title": "Примроуз-хилл"
+        },
+        {
+          "time": 41.48,
+          "src": "media/slides/ch18_002.webp",
+          "title": "Дети на склоне"
+        },
+        {
+          "time": 72.48,
+          "src": "media/slides/ch18_003.webp",
+          "title": "Пузырёк стрихнина"
+        },
+        {
+          "time": 90.76,
+          "src": "media/slides/ch18_004.webp",
+          "title": "Хозяин дома"
+        },
+        {
+          "time": 119.52,
+          "src": "media/slides/ch18_005.webp",
+          "title": "Выброшен в коридор"
+        },
+        {
+          "time": 130.2,
+          "src": "media/slides/ch18_006.webp",
+          "title": "Посылка на почту"
+        },
+        {
+          "time": 149.6,
+          "src": "media/slides/ch18_007.webp",
+          "title": "Белое как камень лицо"
+        },
+        {
+          "time": 170.0,
+          "src": "media/slides/ch18_008.webp",
+          "title": "Ночь мук"
+        },
+        {
+          "time": 189.16,
+          "src": "media/slides/ch18_009.webp",
+          "title": "Стеклянные руки"
+        },
+        {
+          "time": 204.2,
+          "src": "media/slides/ch18_010.webp",
+          "title": "Кончики ногтей"
+        },
+        {
+          "time": 220.32,
+          "src": "media/slides/ch18_011.webp",
+          "title": "Ничто в зеркале"
+        },
+        {
+          "time": 246.72,
+          "src": "media/slides/ch18_012.webp",
+          "title": "Стук в дверь"
+        },
+        {
+          "time": 265.92,
+          "src": "media/slides/ch18_013.webp",
+          "title": "На крышке бака"
+        },
+        {
+          "time": 272.32,
+          "src": "media/slides/ch18_014.webp",
+          "title": "Дверь выломана"
+        },
+        {
+          "time": 280.28,
+          "src": "media/slides/ch18_015.webp",
+          "title": "Взгляд сквозь него"
+        },
+        {
+          "time": 296.6,
+          "src": "media/slides/ch18_016.webp",
+          "title": "Совещание"
+        },
+        {
+          "time": 301.2,
+          "src": "media/slides/ch18_017.webp",
+          "title": "Динамо-машины падают"
+        },
+        {
+          "time": 308.52,
+          "src": "media/slides/ch18_018.webp",
+          "title": "Поджог"
+        },
+        {
+          "time": 315.88,
+          "src": "media/slides/ch18_019.webp",
+          "title": "«Вы подожгли дом!»"
+        },
+        {
+          "time": 332.56,
+          "src": "media/slides/ch18_020.webp",
+          "title": "Невидимый на улице"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 11,
+          "time": 53.36,
+          "end": 72.14,
+          "title": "Решают ли сверхспособности проблемы: «а что дальше?»"
+        },
+        {
+          "number": 14,
+          "time": 210.14,
+          "end": 212.22,
+          "title": "Как человек дан самому себе и что такое поступок?"
+        },
+        {
+          "number": 35,
+          "time": 237.7,
+          "end": 246.42,
+          "title": "Как лондонская предыстория меняет оценку Гриффина?"
+        }
+      ]
+    },
+    {
+      "id": "ch19",
+      "number": 19,
+      "title": "Раздел 19. На Оксфорд-стрит",
+      "shortTitle": "На Оксфорд-стрит",
+      "duration": 328.68,
+      "audio": "media/chapters/ch19.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch19_001.webp",
+          "title": "Невидимые ступени"
+        },
+        {
+          "time": 11.76,
+          "src": "media/slides/ch19_002.webp",
+          "title": "Зрячий в городе слепых"
+        },
+        {
+          "time": 31.2,
+          "src": "media/slides/ch19_003.webp",
+          "title": "Корзина с сифонами"
+        },
+        {
+          "time": 49.64,
+          "src": "media/slides/ch19_004.webp",
+          "title": "Извозчик и корзина"
+        },
+        {
+          "time": 63.12,
+          "src": "media/slides/ch19_005.webp",
+          "title": "Оксфорд-стрит"
+        },
+        {
+          "time": 88.88,
+          "src": "media/slides/ch19_006.webp",
+          "title": "В кэбе"
+        },
+        {
+          "time": 126.36,
+          "src": "media/slides/ch19_007.webp",
+          "title": "Бег по морозу"
+        },
+        {
+          "time": 130.44,
+          "src": "media/slides/ch19_008.webp",
+          "title": "Белая собачка"
+        },
+        {
+          "time": 137.52,
+          "src": "media/slides/ch19_009.webp",
+          "title": "Нос вместо глаз"
+        },
+        {
+          "time": 159.2,
+          "src": "media/slides/ch19_010.webp",
+          "title": "«Армия спасения»"
+        },
+        {
+          "time": 169.48,
+          "src": "media/slides/ch19_011.webp",
+          "title": "Белые ступени"
+        },
+        {
+          "time": 193.68,
+          "src": "media/slides/ch19_012.webp",
+          "title": "Два мальчугана"
+        },
+        {
+          "time": 212.24,
+          "src": "media/slides/ch19_013.webp",
+          "title": "Ноги-привидение"
+        },
+        {
+          "time": 220.88,
+          "src": "media/slides/ch19_014.webp",
+          "title": "Рука мальчика"
+        },
+        {
+          "time": 230.8,
+          "src": "media/slides/ch19_015.webp",
+          "title": "«Ноги бегут!»"
+        },
+        {
+          "time": 248.16,
+          "src": "media/slides/ch19_016.webp",
+          "title": "Высыхающий след"
+        },
+        {
+          "time": 268.56,
+          "src": "media/slides/ch19_017.webp",
+          "title": "След Робинзона"
+        },
+        {
+          "time": 289.0,
+          "src": "media/slides/ch19_018.webp",
+          "title": "Снег в переулке"
+        },
+        {
+          "time": 302.72,
+          "src": "media/slides/ch19_019.webp",
+          "title": "Чёрный дым над крышами"
+        },
+        {
+          "time": 319.8,
+          "src": "media/slides/ch19_020.webp",
+          "title": "Кемп у окна"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 12,
+          "time": 107.86,
+          "end": 125.98,
+          "title": "Почему у Гриффина два кошмара: «меня не замечают» и «меня слишком замечают»?"
+        },
+        {
+          "number": 39,
+          "time": 148.16,
+          "end": 159.7,
+          "title": "Почему тело выдаёт невидимку?"
+        },
+        {
+          "number": 44,
+          "time": 181.06,
+          "end": 193.5,
+          "title": "Что значит гимн «Когда мы лик Его узрим?»"
+        },
+        {
+          "number": 46,
+          "time": 262.74,
+          "end": 284.0,
+          "title": "Что говорят имена и прозвища героя?"
+        }
+      ]
+    },
+    {
+      "id": "ch20",
+      "number": 20,
+      "title": "Раздел 20. Ночь в «Омниуме»",
+      "shortTitle": "Ночь в «Омниуме»",
+      "duration": 355.87,
+      "audio": "media/chapters/ch20.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch20_001.webp",
+          "title": "Вьюга"
+        },
+        {
+          "time": 41.04,
+          "src": "media/slides/ch20_002.webp",
+          "title": "Дома-крепости"
+        },
+        {
+          "time": 66.32,
+          "src": "media/slides/ch20_003.webp",
+          "title": "Подъезд «Омниума»"
+        },
+        {
+          "time": 75.32,
+          "src": "media/slides/ch20_004.webp",
+          "title": "Отделение кроватей"
+        },
+        {
+          "time": 98.0,
+          "src": "media/slides/ch20_005.webp",
+          "title": "Закрытие магазина"
+        },
+        {
+          "time": 107.04,
+          "src": "media/slides/ch20_006.webp",
+          "title": "Один в лабиринте"
+        },
+        {
+          "time": 113.96,
+          "src": "media/slides/ch20_007.webp",
+          "title": "Снова человек"
+        },
+        {
+          "time": 123.72,
+          "src": "media/slides/ch20_008.webp",
+          "title": "Ночной ужин"
+        },
+        {
+          "time": 127.72,
+          "src": "media/slides/ch20_009.webp",
+          "title": "Шоколад и бургонское"
+        },
+        {
+          "time": 131.72,
+          "src": "media/slides/ch20_010.webp",
+          "title": "Картонные носы"
+        },
+        {
+          "time": 150.92,
+          "src": "media/slides/ch20_011.webp",
+          "title": "Ложе из одеял"
+        },
+        {
+          "time": 177.12,
+          "src": "media/slides/ch20_012.webp",
+          "title": "Сон о могиле"
+        },
+        {
+          "time": 199.0,
+          "src": "media/slides/ch20_013.webp",
+          "title": "Каменные лица"
+        },
+        {
+          "time": 243.0,
+          "src": "media/slides/ch20_014.webp",
+          "title": "Серая заря"
+        },
+        {
+          "time": 251.08,
+          "src": "media/slides/ch20_015.webp",
+          "title": "Безлицая фигура"
+        },
+        {
+          "time": 263.36,
+          "src": "media/slides/ch20_016.webp",
+          "title": "«Держите двери!»"
+        },
+        {
+          "time": 271.08,
+          "src": "media/slides/ch20_017.webp",
+          "title": "Художественные горшки"
+        },
+        {
+          "time": 293.12,
+          "src": "media/slides/ch20_018.webp",
+          "title": "Повар в белом"
+        },
+        {
+          "time": 314.76,
+          "src": "media/slides/ch20_019.webp",
+          "title": "Брошенная добыча"
+        },
+        {
+          "time": 327.32,
+          "src": "media/slides/ch20_020.webp",
+          "title": "Снова на улице"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 12,
+          "time": 143.48,
+          "end": 150.66,
+          "title": "Почему у Гриффина два кошмара: «меня не замечают» и «меня слишком замечают»?"
+        },
+        {
+          "number": 15,
+          "time": 187.48,
+          "end": 189.58,
+          "title": "Почему уникальность входит в мир как соблазн?"
+        },
+        {
+          "number": 30,
+          "time": 223.04,
+          "end": 242.7,
+          "title": "Есть ли у Гриффина сакральное?"
+        }
+      ]
+    },
+    {
+      "id": "ch21",
+      "number": 21,
+      "title": "Раздел 21. Горбун с Друри-Лейн",
+      "shortTitle": "Горбун с Друри-Лейн",
+      "duration": 313.24,
+      "audio": "media/chapters/ch21.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch21_001.webp",
+          "title": "Снег облепляет"
+        },
+        {
+          "time": 32.04,
+          "src": "media/slides/ch21_002.webp",
+          "title": "Влажный проблеск"
+        },
+        {
+          "time": 43.92,
+          "src": "media/slides/ch21_003.webp",
+          "title": "Грязные ступни"
+        },
+        {
+          "time": 69.92,
+          "src": "media/slides/ch21_004.webp",
+          "title": "Лавочка с масками"
+        },
+        {
+          "time": 87.92,
+          "src": "media/slides/ch21_005.webp",
+          "title": "Сбит с ног"
+        },
+        {
+          "time": 93.76,
+          "src": "media/slides/ch21_006.webp",
+          "title": "Лоток с фиалками"
+        },
+        {
+          "time": 100.44,
+          "src": "media/slides/ch21_007.webp",
+          "title": "Лавка костюмера"
+        },
+        {
+          "time": 115.48,
+          "src": "media/slides/ch21_008.webp",
+          "title": "За трюмо"
+        },
+        {
+          "time": 119.96,
+          "src": "media/slides/ch21_009.webp",
+          "title": "Маленький горбун"
+        },
+        {
+          "time": 139.96,
+          "src": "media/slides/ch21_010.webp",
+          "title": "Завтрак горбуна"
+        },
+        {
+          "time": 145.88,
+          "src": "media/slides/ch21_011.webp",
+          "title": "Охотник затворять двери"
+        },
+        {
+          "time": 165.84,
+          "src": "media/slides/ch21_012.webp",
+          "title": "На лестнице"
+        },
+        {
+          "time": 178.48,
+          "src": "media/slides/ch21_013.webp",
+          "title": "Старинный револьвер"
+        },
+        {
+          "time": 188.32,
+          "src": "media/slides/ch21_014.webp",
+          "title": "«Крысы»"
+        },
+        {
+          "time": 207.6,
+          "src": "media/slides/ch21_015.webp",
+          "title": "Стул на площадке"
+        },
+        {
+          "time": 223.84,
+          "src": "media/slides/ch21_016.webp",
+          "title": "Мешок из простыни"
+        },
+        {
+          "time": 235.4,
+          "src": "media/slides/ch21_017.webp",
+          "title": "«В Англии, в наше время!»"
+        },
+        {
+          "time": 256.08,
+          "src": "media/slides/ch21_018.webp",
+          "title": "Невидимка вскочил"
+        },
+        {
+          "time": 262.28,
+          "src": "media/slides/ch21_019.webp",
+          "title": "Кемп сдерживается"
+        },
+        {
+          "time": 280.6,
+          "src": "media/slides/ch21_020.webp",
+          "title": "«Я никогда никого не виню»"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 35,
+          "time": 55.8,
+          "end": 70.54,
+          "title": "Как лондонская предыстория меняет оценку Гриффина?"
+        },
+        {
+          "number": 36,
+          "time": 153.32,
+          "end": 166.74,
+          "title": "Зачем в романе о невидимке столько запертых дверей?"
+        },
+        {
+          "number": 39,
+          "time": 286.34,
+          "end": 313.22,
+          "title": "Почему тело выдаёт невидимку?"
+        },
+        {
+          "number": 42,
+          "time": 286.34,
+          "end": 313.22,
+          "title": "Зачем месяцы сжаты в абзац, а последние сутки растянуты на полкниги?"
+        }
+      ]
+    },
+    {
+      "id": "ch22",
+      "number": 22,
+      "title": "Раздел 22. Карикатура на человека",
+      "shortTitle": "Карикатура на человека",
+      "duration": 360.32,
+      "audio": "media/chapters/ch22.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch22_001.webp",
+          "title": "Хлеб и сыр"
+        },
+        {
+          "time": 15.72,
+          "src": "media/slides/ch22_002.webp",
+          "title": "Яркий день за занавеской"
+        },
+        {
+          "time": 35.64,
+          "src": "media/slides/ch22_003.webp",
+          "title": "Кладовая костюмов"
+        },
+        {
+          "time": 46.04,
+          "src": "media/slides/ch22_004.webp",
+          "title": "Нос, очки, бакенбарды"
+        },
+        {
+          "time": 62.92,
+          "src": "media/slides/ch22_005.webp",
+          "title": "Деньги из конторки"
+        },
+        {
+          "time": 87.6,
+          "src": "media/slides/ch22_006.webp",
+          "title": "Туалетное зеркальце"
+        },
+        {
+          "time": 93.36,
+          "src": "media/slides/ch22_007.webp",
+          "title": "Осмотр в трюмо"
+        },
+        {
+          "time": 107.08,
+          "src": "media/slides/ch22_008.webp",
+          "title": "Выход на улицу"
+        },
+        {
+          "time": 146.4,
+          "src": "media/slides/ch22_009.webp",
+          "title": "Стрэнд"
+        },
+        {
+          "time": 174.72,
+          "src": "media/slides/ch22_010.webp",
+          "title": "Обманутый аппетит"
+        },
+        {
+          "time": 194.36,
+          "src": "media/slides/ch22_011.webp",
+          "title": "Отдельная комната"
+        },
+        {
+          "time": 202.4,
+          "src": "media/slides/ch22_012.webp",
+          "title": "Сигара и вьюга"
+        },
+        {
+          "time": 234.0,
+          "src": "media/slides/ch22_013.webp",
+          "title": "Всё недоступно"
+        },
+        {
+          "time": 244.96,
+          "src": "media/slides/ch22_014.webp",
+          "title": "Далила"
+        },
+        {
+          "time": 255.68,
+          "src": "media/slides/ch22_015.webp",
+          "title": "Карикатура на человека"
+        },
+        {
+          "time": 312.0,
+          "src": "media/slides/ch22_016.webp",
+          "title": "Возврат записей"
+        },
+        {
+          "time": 316.0,
+          "src": "media/slides/ch22_017.webp",
+          "title": "Ящики со склянками"
+        },
+        {
+          "time": 320.0,
+          "src": "media/slides/ch22_018.webp",
+          "title": "Отъезд в метель"
+        },
+        {
+          "time": 332.8,
+          "src": "media/slides/ch22_019.webp",
+          "title": "«Покончил я с этим полицейским?»"
+        },
+        {
+          "time": 342.44,
+          "src": "media/slides/ch22_020.webp",
+          "title": "Бешенство"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 11,
+          "time": 72.28,
+          "end": 82.24,
+          "title": "Решают ли сверхспособности проблемы: «а что дальше?»"
+        },
+        {
+          "number": 12,
+          "time": 131.16,
+          "end": 147.2,
+          "title": "Почему у Гриффина два кошмара: «меня не замечают» и «меня слишком замечают»?"
+        },
+        {
+          "number": 14,
+          "time": 220.18,
+          "end": 224.0,
+          "title": "Как человек дан самому себе и что такое поступок?"
+        },
+        {
+          "number": 35,
+          "time": 263.86,
+          "end": 294.16,
+          "title": "Как лондонская предыстория меняет оценку Гриффина?"
+        },
+        {
+          "number": 43,
+          "time": 263.86,
+          "end": 294.16,
+          "title": "Почему в романе о гениальном физике так тщательно считают деньги?"
+        },
+        {
+          "number": 45,
+          "time": 263.86,
+          "end": 294.16,
+          "title": "Почему в мире книги нет семьи, а первая жертва бегства — ребёнок?"
+        }
+      ]
+    },
+    {
+      "id": "ch23",
+      "number": 23,
+      "title": "Раздел 23. План, который не удался",
+      "shortTitle": "План, который не удался",
+      "duration": 371.8,
+      "audio": "media/chapters/ch23.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch23_001.webp",
+          "title": "Трое на холме"
+        },
+        {
+          "time": 14.16,
+          "src": "media/slides/ch23_002.webp",
+          "title": "Пароход во Францию"
+        },
+        {
+          "time": 38.08,
+          "src": "media/slides/ch23_003.webp",
+          "title": "Марвел в камере"
+        },
+        {
+          "time": 68.32,
+          "src": "media/slides/ch23_004.webp",
+          "title": "«Ни одной душе»"
+        },
+        {
+          "time": 80.12,
+          "src": "media/slides/ch23_005.webp",
+          "title": "Руки в боки"
+        },
+        {
+          "time": 84.12,
+          "src": "media/slides/ch23_006.webp",
+          "title": "Один против всех"
+        },
+        {
+          "time": 127.96,
+          "src": "media/slides/ch23_007.webp",
+          "title": "Кемп гладит усы"
+        },
+        {
+          "time": 150.8,
+          "src": "media/slides/ch23_008.webp",
+          "title": "Царство террора"
+        },
+        {
+          "time": 163.92,
+          "src": "media/slides/ch23_009.webp",
+          "title": "Записки под дверью"
+        },
+        {
+          "time": 174.4,
+          "src": "media/slides/ch23_010.webp",
+          "title": "Входная дверь"
+        },
+        {
+          "time": 204.76,
+          "src": "media/slides/ch23_011.webp",
+          "title": "«Не будьте одиноким волком»"
+        },
+        {
+          "time": 210.72,
+          "src": "media/slides/ch23_012.webp",
+          "title": "Миллион помощников"
+        },
+        {
+          "time": 239.24,
+          "src": "media/slides/ch23_013.webp",
+          "title": "«Предатель!»"
+        },
+        {
+          "time": 256.68,
+          "src": "media/slides/ch23_014.webp",
+          "title": "Выпавший ключ"
+        },
+        {
+          "time": 272.08,
+          "src": "media/slides/ch23_015.webp",
+          "title": "Борьба у двери"
+        },
+        {
+          "time": 277.36,
+          "src": "media/slides/ch23_016.webp",
+          "title": "Кемп в углу площадки"
+        },
+        {
+          "time": 284.52,
+          "src": "media/slides/ch23_017.webp",
+          "title": "Полковник Эдай"
+        },
+        {
+          "time": 296.72,
+          "src": "media/slides/ch23_018.webp",
+          "title": "Удар «ничто»"
+        },
+        {
+          "time": 308.64,
+          "src": "media/slides/ch23_019.webp",
+          "title": "Дверь захлопнулась"
+        },
+        {
+          "time": 315.76,
+          "src": "media/slides/ch23_020.webp",
+          "title": "«Он бежал!»"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 9,
+          "time": 75.36,
+          "end": 80.12,
+          "title": "Зачем Уэллс отдал гениальное открытие психопату?"
+        },
+        {
+          "number": 13,
+          "time": 214.54,
+          "end": 226.76,
+          "title": "Зачем Гриффину «царство террора», если у него нет цели?"
+        },
+        {
+          "number": 15,
+          "time": 331.22,
+          "end": 345.08,
+          "title": "Почему уникальность входит в мир как соблазн?"
+        },
+        {
+          "number": 29,
+          "time": 344.8,
+          "end": 371.58,
+          "title": "Почему герои принимают свои главные решения?"
+        }
+      ]
+    },
+    {
+      "id": "ch24",
+      "number": 24,
+      "title": "Раздел 24. Охота на Невидимку",
+      "shortTitle": "Охота на Невидимку",
+      "duration": 327.25,
+      "audio": "media/chapters/ch24.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch24_001.webp",
+          "title": "На площадке"
+        },
+        {
+          "time": 15.44,
+          "src": "media/slides/ch24_002.webp",
+          "title": "«Голый эгоизм»"
+        },
+        {
+          "time": 65.92,
+          "src": "media/slides/ch24_003.webp",
+          "title": "Полицейские у двери"
+        },
+        {
+          "time": 77.6,
+          "src": "media/slides/ch24_004.webp",
+          "title": "Ищейки"
+        },
+        {
+          "time": 82.44,
+          "src": "media/slides/ch24_005.webp",
+          "title": "Видимая пища"
+        },
+        {
+          "time": 106.12,
+          "src": "media/slides/ch24_006.webp",
+          "title": "«Будто не по чести»"
+        },
+        {
+          "time": 115.44,
+          "src": "media/slides/ch24_007.webp",
+          "title": "Приготовить на случай"
+        },
+        {
+          "time": 158.72,
+          "src": "media/slides/ch24_008.webp",
+          "title": "Ребёнок у ворот"
+        },
+        {
+          "time": 183.68,
+          "src": "media/slides/ch24_009.webp",
+          "title": "Бег по дюнам"
+        },
+        {
+          "time": 199.32,
+          "src": "media/slides/ch24_010.webp",
+          "title": "Кустарники Хинтондина"
+        },
+        {
+          "time": 214.92,
+          "src": "media/slides/ch24_011.webp",
+          "title": "Поезд с запертыми дверями"
+        },
+        {
+          "time": 222.64,
+          "src": "media/slides/ch24_012.webp",
+          "title": "Кучки с ружьями"
+        },
+        {
+          "time": 233.0,
+          "src": "media/slides/ch24_013.webp",
+          "title": "Верховой полицейский"
+        },
+        {
+          "time": 239.56,
+          "src": "media/slides/ch24_014.webp",
+          "title": "Дети спешат домой"
+        },
+        {
+          "time": 245.2,
+          "src": "media/slides/ch24_015.webp",
+          "title": "Указ на стене"
+        },
+        {
+          "time": 250.88,
+          "src": "media/slides/ch24_016.webp",
+          "title": "Запертые двери"
+        },
+        {
+          "time": 255.92,
+          "src": "media/slides/ch24_017.webp",
+          "title": "Пищу под замок"
+        },
+        {
+          "time": 261.0,
+          "src": "media/slides/ch24_018.webp",
+          "title": "Осадное положение"
+        },
+        {
+          "time": 278.8,
+          "src": "media/slides/ch24_019.webp",
+          "title": "Загнанный"
+        },
+        {
+          "time": 300.68,
+          "src": "media/slides/ch24_020.webp",
+          "title": "Обращённая тайна"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 17,
+          "time": 132.26,
+          "end": 155.34,
+          "title": "Почему мы сочувствуем загнанному зверю и что сказал бы ему священник?"
+        },
+        {
+          "number": 31,
+          "time": 168.22,
+          "end": 178.66,
+          "title": "Какой символ в книге главный?"
+        },
+        {
+          "number": 40,
+          "time": 268.82,
+          "end": 278.6,
+          "title": "На какие роли распадается толпа?"
+        },
+        {
+          "number": 45,
+          "time": 306.7,
+          "end": 326.62,
+          "title": "Почему в мире книги нет семьи, а первая жертва бегства — ребёнок?"
+        }
+      ]
+    },
+    {
+      "id": "ch25",
+      "number": 25,
+      "title": "Раздел 25. Смерть мистера Уикстида",
+      "shortTitle": "Смерть мистера Уикстида",
+      "duration": 294.66,
+      "audio": "media/chapters/ch25.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch25_001.webp",
+          "title": "Молва"
+        },
+        {
+          "time": 6.48,
+          "src": "media/slides/ch25_002.webp",
+          "title": "Из кустарников"
+        },
+        {
+          "time": 18.44,
+          "src": "media/slides/ch25_003.webp",
+          "title": "Прут в воздухе"
+        },
+        {
+          "time": 28.4,
+          "src": "media/slides/ch25_004.webp",
+          "title": "Песчаная яма"
+        },
+        {
+          "time": 33.32,
+          "src": "media/slides/ch25_005.webp",
+          "title": "Ворота лорда Бэрдока"
+        },
+        {
+          "time": 38.28,
+          "src": "media/slides/ch25_006.webp",
+          "title": "Мистер Уикстид"
+        },
+        {
+          "time": 82.0,
+          "src": "media/slides/ch25_007.webp",
+          "title": "Девочка в поле"
+        },
+        {
+          "time": 100.24,
+          "src": "media/slides/ch25_008.webp",
+          "title": "Купа буков"
+        },
+        {
+          "time": 104.24,
+          "src": "media/slides/ch25_009.webp",
+          "title": "Догадка рассказчика"
+        },
+        {
+          "time": 116.32,
+          "src": "media/slides/ch25_010.webp",
+          "title": "Странная палка"
+        },
+        {
+          "time": 144.28,
+          "src": "media/slides/ch25_011.webp",
+          "title": "Загнан в угол"
+        },
+        {
+          "time": 161.4,
+          "src": "media/slides/ch25_012.webp",
+          "title": "Прут в крапиве"
+        },
+        {
+          "time": 175.68,
+          "src": "media/slides/ch25_013.webp",
+          "title": "Раскаяние"
+        },
+        {
+          "time": 208.32,
+          "src": "media/slides/ch25_014.webp",
+          "title": "Голос над клевером"
+        },
+        {
+          "time": 230.84,
+          "src": "media/slides/ch25_015.webp",
+          "title": "Объявление у станции"
+        },
+        {
+          "time": 237.04,
+          "src": "media/slides/ch25_016.webp",
+          "title": "Лай собак"
+        },
+        {
+          "time": 248.0,
+          "src": "media/slides/ch25_017.webp",
+          "title": "Ночь в поле"
+        },
+        {
+          "time": 259.64,
+          "src": "media/slides/ch25_018.webp",
+          "title": "Утро последней борьбы"
+        },
+        {
+          "time": 271.32,
+          "src": "media/slides/ch25_019.webp",
+          "title": "Два приговора"
+        },
+        {
+          "time": 283.0,
+          "src": "media/slides/ch25_020.webp",
+          "title": "Весы"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 19,
+          "time": 62.66,
+          "end": 70.68,
+          "title": "Почему Арате мы прощаем убийства, а Гриффину нет?"
+        },
+        {
+          "number": 24,
+          "time": 185.84,
+          "end": 206.56,
+          "title": "Кто рассказывает историю и почему он сочувствует Гриффину?"
+        },
+        {
+          "number": 42,
+          "time": 259.68,
+          "end": 273.46,
+          "title": "Зачем месяцы сжаты в абзац, а последние сутки растянуты на полкниги?"
+        }
+      ]
+    },
+    {
+      "id": "ch26",
+      "number": 26,
+      "title": "Раздел 26. Невидимый Первый",
+      "shortTitle": "Невидимый Первый",
+      "duration": 359.56,
+      "audio": "media/chapters/ch26.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch26_001.webp",
+          "title": "Засаленное письмо"
+        },
+        {
+          "time": 36.68,
+          "src": "media/slides/ch26_002.webp",
+          "title": "Эра Невидимого"
+        },
+        {
+          "time": 96.16,
+          "src": "media/slides/ch26_003.webp",
+          "title": "Доплатить два пенса"
+        },
+        {
+          "time": 129.56,
+          "src": "media/slides/ch26_004.webp",
+          "title": "Ставни закрыты"
+        },
+        {
+          "time": 133.56,
+          "src": "media/slides/ch26_005.webp",
+          "title": "Маленький револьвер"
+        },
+        {
+          "time": 140.12,
+          "src": "media/slides/ch26_006.webp",
+          "title": "Горничная с записками"
+        },
+        {
+          "time": 153.56,
+          "src": "media/slides/ch26_007.webp",
+          "title": "«Приманкой буду я»"
+        },
+        {
+          "time": 161.08,
+          "src": "media/slides/ch26_008.webp",
+          "title": "Эдай за дверью"
+        },
+        {
+          "time": 181.8,
+          "src": "media/slides/ch26_009.webp",
+          "title": "Булыжник на столе"
+        },
+        {
+          "time": 188.0,
+          "src": "media/slides/ch26_010.webp",
+          "title": "Звезда трещин"
+        },
+        {
+          "time": 211.56,
+          "src": "media/slides/ch26_011.webp",
+          "title": "«Нет… лишнего»"
+        },
+        {
+          "time": 229.44,
+          "src": "media/slides/ch26_012.webp",
+          "title": "Ветерок по траве"
+        },
+        {
+          "time": 248.08,
+          "src": "media/slides/ch26_013.webp",
+          "title": "Револьвер в воздухе"
+        },
+        {
+          "time": 264.36,
+          "src": "media/slides/ch26_014.webp",
+          "title": "Жизнь прекрасна"
+        },
+        {
+          "time": 285.12,
+          "src": "media/slides/ch26_015.webp",
+          "title": "Разговор с пустотой"
+        },
+        {
+          "time": 303.08,
+          "src": "media/slides/ch26_016.webp",
+          "title": "Руки за спиной"
+        },
+        {
+          "time": 317.52,
+          "src": "media/slides/ch26_017.webp",
+          "title": "Синий дымок"
+        },
+        {
+          "time": 325.28,
+          "src": "media/slides/ch26_018.webp",
+          "title": "Две жёлтые бабочки"
+        },
+        {
+          "time": 336.72,
+          "src": "media/slides/ch26_019.webp",
+          "title": "Тишина у ворот"
+        },
+        {
+          "time": 348.16,
+          "src": "media/slides/ch26_020.webp",
+          "title": "Кемп у разбитого окна"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 13,
+          "time": 67.72,
+          "end": 87.98,
+          "title": "Зачем Гриффину «царство террора», если у него нет цели?"
+        },
+        {
+          "number": 16,
+          "time": 107.38,
+          "end": 126.74,
+          "title": "Почему тайна Гриффина переходит к Марвелу: что такое онтология соблазна?"
+        },
+        {
+          "number": 29,
+          "time": 333.58,
+          "end": 359.44,
+          "title": "Почему герои принимают свои главные решения?"
+        },
+        {
+          "number": 37,
+          "time": 333.58,
+          "end": 359.44,
+          "title": "Почему Гриффин проигрывает информационную войну?"
+        },
+        {
+          "number": 44,
+          "time": 333.58,
+          "end": 359.44,
+          "title": "Что значит гимн «Когда мы лик Его узрим?»"
+        }
+      ]
+    },
+    {
+      "id": "ch27",
+      "number": 27,
+      "title": "Раздел 27. Осада дома Кемпа",
+      "shortTitle": "Осада дома Кемпа",
+      "duration": 330.23,
+      "audio": "media/chapters/ch27.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch27_001.webp",
+          "title": "Неподвижный Эдай"
+        },
+        {
+          "time": 14.24,
+          "src": "media/slides/ch27_002.webp",
+          "title": "Трое на дороге"
+        },
+        {
+          "time": 26.12,
+          "src": "media/slides/ch27_003.webp",
+          "title": "Топор у ставней"
+        },
+        {
+          "time": 38.08,
+          "src": "media/slides/ch27_004.webp",
+          "title": "Револьвер прыгнул"
+        },
+        {
+          "time": 71.32,
+          "src": "media/slides/ch27_005.webp",
+          "title": "Двое полицейских с кочергами"
+        },
+        {
+          "time": 75.32,
+          "src": "media/slides/ch27_006.webp",
+          "title": "Кочерга против топора"
+        },
+        {
+          "time": 82.8,
+          "src": "media/slides/ch27_007.webp",
+          "title": "Пробитая картина"
+        },
+        {
+          "time": 90.32,
+          "src": "media/slides/ch27_008.webp",
+          "title": "Топор в воздухе"
+        },
+        {
+          "time": 102.92,
+          "src": "media/slides/ch27_009.webp",
+          "title": "Стойка для зонтиков"
+        },
+        {
+          "time": 125.28,
+          "src": "media/slides/ch27_010.webp",
+          "title": "Пустая столовая"
+        },
+        {
+          "time": 132.52,
+          "src": "media/slides/ch27_011.webp",
+          "title": "«Доктор Кемп — герой»"
+        },
+        {
+          "time": 184.04,
+          "src": "media/slides/ch27_012.webp",
+          "title": "Мистер Гилас проснулся"
+        },
+        {
+          "time": 191.92,
+          "src": "media/slides/ch27_013.webp",
+          "title": "Разгромленный дом"
+        },
+        {
+          "time": 195.92,
+          "src": "media/slides/ch27_014.webp",
+          "title": "Бегство через окно"
+        },
+        {
+          "time": 217.72,
+          "src": "media/slides/ch27_015.webp",
+          "title": "Гилас бежит"
+        },
+        {
+          "time": 225.72,
+          "src": "media/slides/ch27_016.webp",
+          "title": "Болты на веранде"
+        },
+        {
+          "time": 243.28,
+          "src": "media/slides/ch27_017.webp",
+          "title": "Лицо за стеклом"
+        },
+        {
+          "time": 255.16,
+          "src": "media/slides/ch27_018.webp",
+          "title": "Затоптанная спаржа"
+        },
+        {
+          "time": 292.12,
+          "src": "media/slides/ch27_019.webp",
+          "title": "Бег с холма"
+        },
+        {
+          "time": 309.44,
+          "src": "media/slides/ch27_020.webp",
+          "title": "Запертые виллы"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 26,
+          "time": 143.24,
+          "end": 150.06,
+          "title": "Зачем Кемп в финале оказывается на месте Гриффина?"
+        },
+        {
+          "number": 36,
+          "time": 151.14,
+          "end": 170.32,
+          "title": "Зачем в романе о невидимке столько запертых дверей?"
+        },
+        {
+          "number": 40,
+          "time": 260.72,
+          "end": 276.58,
+          "title": "На какие роли распадается толпа?"
+        }
+      ]
+    },
+    {
+      "id": "ch28",
+      "number": 28,
+      "title": "Раздел 28. Гибель Невидимки",
+      "shortTitle": "Гибель Невидимки",
+      "duration": 323.62,
+      "audio": "media/chapters/ch28.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch28_001.webp",
+          "title": "Город у подножия"
+        },
+        {
+          "time": 5.64,
+          "src": "media/slides/ch28_002.webp",
+          "title": "Конка"
+        },
+        {
+          "time": 15.24,
+          "src": "media/slides/ch28_003.webp",
+          "title": "«Весёлые игроки» запираются"
+        },
+        {
+          "time": 19.24,
+          "src": "media/slides/ch28_004.webp",
+          "title": "Землекопы"
+        },
+        {
+          "time": 35.68,
+          "src": "media/slides/ch28_005.webp",
+          "title": "Переулок"
+        },
+        {
+          "time": 53.32,
+          "src": "media/slides/ch28_006.webp",
+          "title": "Охота переменилась"
+        },
+        {
+          "time": 77.2,
+          "src": "media/slides/ch28_007.webp",
+          "title": "«Станьте в ряд!»"
+        },
+        {
+          "time": 81.2,
+          "src": "media/slides/ch28_008.webp",
+          "title": "Кемп сбит с ног"
+        },
+        {
+          "time": 118.48,
+          "src": "media/slides/ch28_009.webp",
+          "title": "Собака на олене"
+        },
+        {
+          "time": 126.68,
+          "src": "media/slides/ch28_010.webp",
+          "title": "Куча людей"
+        },
+        {
+          "time": 147.68,
+          "src": "media/slides/ch28_011.webp",
+          "title": "«Оставьте, болваны!»"
+        },
+        {
+          "time": 152.72,
+          "src": "media/slides/ch28_012.webp",
+          "title": "На коленях в воздухе"
+        },
+        {
+          "time": 173.16,
+          "src": "media/slides/ch28_013.webp",
+          "title": "Не дышит"
+        },
+        {
+          "time": 181.72,
+          "src": "media/slides/ch28_014.webp",
+          "title": "Морщинистый палец"
+        },
+        {
+          "time": 187.48,
+          "src": "media/slides/ch28_015.webp",
+          "title": "Стеклянная рука"
+        },
+        {
+          "time": 203.76,
+          "src": "media/slides/ch28_016.webp",
+          "title": "Медленное распространение"
+        },
+        {
+          "time": 225.16,
+          "src": "media/slides/ch28_017.webp",
+          "title": "Лица толпы"
+        },
+        {
+          "time": 247.48,
+          "src": "media/slides/ch28_018.webp",
+          "title": "«Покройте ему лицо!»"
+        },
+        {
+          "time": 252.72,
+          "src": "media/slides/ch28_019.webp",
+          "title": "Под простынёй"
+        },
+        {
+          "time": 257.44,
+          "src": "media/slides/ch28_020.webp",
+          "title": "Убогая комната"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 20,
+          "time": 140.74,
+          "end": 147.68,
+          "title": "Чего не выдержал Гриффин?"
+        },
+        {
+          "number": 21,
+          "time": 278.3,
+          "end": 292.82,
+          "title": "Почему общество никогда не готово к открытию?"
+        },
+        {
+          "number": 32,
+          "time": 292.26,
+          "end": 323.3,
+          "title": "Почему толпа кричит «Покройте ему лицо!»?"
+        },
+        {
+          "number": 40,
+          "time": 292.26,
+          "end": 323.3,
+          "title": "На какие роли распадается толпа?"
+        }
+      ]
+    },
+    {
+      "id": "ch29",
+      "number": 29,
+      "title": "Раздел 29. Эпилог. Хозяин гостиницы «Невидимка»",
+      "shortTitle": "Эпилог. Хозяин гостиницы «Невидимка»",
+      "duration": 329.37,
+      "audio": "media/chapters/ch29.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch29_001.webp",
+          "title": "Вывеска"
+        },
+        {
+          "time": 18.96,
+          "src": "media/slides/ch29_002.webp",
+          "title": "Хозяин за стойкой"
+        },
+        {
+          "time": 26.52,
+          "src": "media/slides/ch29_003.webp",
+          "title": "Рассказ за кружкой"
+        },
+        {
+          "time": 37.36,
+          "src": "media/slides/ch29_004.webp",
+          "title": "Суд"
+        },
+        {
+          "time": 47.96,
+          "src": "media/slides/ch29_005.webp",
+          "title": "Гинея в вечер"
+        },
+        {
+          "time": 69.48,
+          "src": "media/slides/ch29_006.webp",
+          "title": "«Нет у меня книг»"
+        },
+        {
+          "time": 96.12,
+          "src": "media/slides/ch29_007.webp",
+          "title": "Бечёвки вместо подтяжек"
+        },
+        {
+          "time": 106.28,
+          "src": "media/slides/ch29_008.webp",
+          "title": "Дороги южной Англии"
+        },
+        {
+          "time": 114.88,
+          "src": "media/slides/ch29_009.webp",
+          "title": "Воскресное утро"
+        },
+        {
+          "time": 120.48,
+          "src": "media/slides/ch29_010.webp",
+          "title": "Стакан джина"
+        },
+        {
+          "time": 126.04,
+          "src": "media/slides/ch29_011.webp",
+          "title": "Под столом"
+        },
+        {
+          "time": 130.32,
+          "src": "media/slides/ch29_012.webp",
+          "title": "Шкаф, ящик, отделение"
+        },
+        {
+          "time": 142.64,
+          "src": "media/slides/ch29_013.webp",
+          "title": "Три тома"
+        },
+        {
+          "time": 146.64,
+          "src": "media/slides/ch29_014.webp",
+          "title": "Канава"
+        },
+        {
+          "time": 150.64,
+          "src": "media/slides/ch29_015.webp",
+          "title": "Глиняная трубка"
+        },
+        {
+          "time": 157.24,
+          "src": "media/slides/ch29_016.webp",
+          "title": "Шифр"
+        },
+        {
+          "time": 162.4,
+          "src": "media/slides/ch29_017.webp",
+          "title": "Сдвинутые брови"
+        },
+        {
+          "time": 173.72,
+          "src": "media/slides/ch29_018.webp",
+          "title": "Мечта в дыму"
+        },
+        {
+          "time": 202.32,
+          "src": "media/slides/ch29_019.webp",
+          "title": "Окно гостиницы ночью"
+        },
+        {
+          "time": 216.4,
+          "src": "media/slides/ch29_020.webp",
+          "title": "Тайна сохранена"
+        }
+      ],
+      "questions": [],
+      "circles": [
+        {
+          "number": 16,
+          "time": 237.56,
+          "end": 270.12,
+          "title": "Почему тайна Гриффина переходит к Марвелу: что такое онтология соблазна?"
+        },
+        {
+          "number": 18,
+          "time": 269.63,
+          "end": 298.96,
+          "title": "Зачем Уэллс написал эту книгу, если очевидные ответы банальны?"
+        },
+        {
+          "number": 22,
+          "time": 298.16,
+          "end": 328.72,
+          "title": "Кого мы считаем чужим?"
+        },
+        {
+          "number": 23,
+          "time": 298.16,
+          "end": 328.72,
+          "title": "Как жить с неразрешимым противоречием?"
+        },
+        {
+          "number": 27,
+          "time": 298.16,
+          "end": 328.72,
+          "title": "Почему тайна в финале достаётся бродяге Марвелу?"
+        },
+        {
+          "number": 34,
+          "time": 298.16,
+          "end": 328.72,
+          "title": "Где в моей жизни я миссис Холл, а где Гриффин?"
+        }
+      ]
+    }
+  ],
+  "totalCirclesCount": 46
+}
