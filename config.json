@@ -114,27 +114,42 @@
           "title": "Метель на дороге"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 1,
+          "id": "q_c01_ch00_0",
+          "shortsCode": "Круг 1",
           "time": 124.1,
-          "end": 135.78,
-          "title": "Что делает человека уникальным и как разобрать «Войну миров» по формуле?"
+          "question": "Что делает человека уникальным и как разобрать «Войну миров» по формуле?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_01.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
         },
         {
-          "number": 18,
+          "id": "q_c18_ch00_1",
+          "shortsCode": "Круг 18",
           "time": 192.9,
-          "end": 198.16,
-          "title": "Зачем Уэллс написал эту книгу, если очевидные ответы банальны?"
+          "question": "Зачем Уэллс написал эту книгу, если очевидные ответы банальны?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_18.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         },
         {
-          "number": 33,
+          "id": "q_c33_ch00_2",
+          "shortsCode": "Круг 33",
           "time": 215.12,
-          "end": 228.58,
-          "title": "Что в книге про викторианскую эпоху, а что про людей вообще?"
+          "question": "Что в книге про викторианскую эпоху, а что про людей вообще?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_33.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 13
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch01",
@@ -245,21 +260,31 @@
           "title": "«Водолазный шлем»"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 2,
+          "id": "q_c02_ch01_0",
+          "shortsCode": "Круг 2",
           "time": 36.92,
-          "end": 39.92,
-          "title": "Какую задачу ставит себе Уэллс и что значат первые слова героя?"
+          "question": "Какую задачу ставит себе Уэллс и что значат первые слова героя?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_02.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         },
         {
-          "number": 31,
+          "id": "q_c31_ch01_1",
+          "shortsCode": "Круг 31",
           "time": 75.52,
-          "end": 92.22,
-          "title": "Какой символ в книге главный?"
+          "question": "Какой символ в книге главный?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_31.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 17
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch02",
@@ -370,21 +395,31 @@
           "title": "Хозяйка засыпает"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 3,
+          "id": "q_c03_ch02_0",
+          "shortsCode": "Круг 3",
           "time": 110.6,
-          "end": 114.6,
-          "title": "Кому принадлежит человек: почему его не оставят в покое?"
+          "question": "Кому принадлежит человек: почему его не оставят в покое?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_03.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         },
         {
-          "number": 4,
+          "id": "q_c04_ch02_1",
+          "shortsCode": "Круг 4",
           "time": 248.7,
-          "end": 258.86,
-          "title": "Доносит ли часовщик или служит порядку?"
+          "question": "Доносит ли часовщик или служит порядку?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_04.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 10
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch03",
@@ -495,21 +530,31 @@
           "title": "«Пегий»"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 41,
+          "id": "q_c41_ch03_0",
+          "shortsCode": "Круг 41",
           "time": 42.86,
-          "end": 46.94,
-          "title": "Почему пустоту видят «пегой»: как работают ложные гипотезы?"
+          "question": "Почему пустоту видят «пегой»: как работают ложные гипотезы?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_41.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         },
         {
-          "number": 43,
+          "id": "q_c43_ch03_1",
+          "shortsCode": "Круг 43",
           "time": 194.4,
-          "end": 208.26,
-          "title": "Почему в романе о гениальном физике так тщательно считают деньги?"
+          "question": "Почему в романе о гениальном физике так тщательно считают деньги?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_43.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 14
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch04",
@@ -620,27 +665,42 @@
           "title": "«Оборотень!»"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 5,
+          "id": "q_c05_ch04_0",
+          "shortsCode": "Круг 5",
           "time": 215.42,
-          "end": 221.18,
-          "title": "Почему слухи делают его преступником: «не я боюсь, это он опасен»?"
+          "question": "Почему слухи делают его преступником: «не я боюсь, это он опасен»?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_05.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 6
         },
         {
-          "number": 42,
+          "id": "q_c42_ch04_1",
+          "shortsCode": "Круг 42",
           "time": 296.74,
-          "end": 312.7,
-          "title": "Зачем месяцы сжаты в абзац, а последние сутки растянуты на полкниги?"
+          "question": "Зачем месяцы сжаты в абзац, а последние сутки растянуты на полкниги?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_42.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 16
         },
         {
-          "number": 44,
+          "id": "q_c44_ch04_2",
+          "shortsCode": "Круг 44",
           "time": 296.74,
-          "end": 312.7,
-          "title": "Что значит гимн «Когда мы лик Его узрим?»"
+          "question": "Что значит гимн «Когда мы лик Его узрим?»",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_44.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 16
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch05",
@@ -751,21 +811,31 @@
           "title": "«В высшей степени любопытная»"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 25,
+          "id": "q_c25_ch05_0",
+          "shortsCode": "Круг 25",
           "time": 26.54,
-          "end": 40.68,
-          "title": "Зачем трагедия начинается как деревенская комедия?"
+          "question": "Зачем трагедия начинается как деревенская комедия?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_25.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 14
         },
         {
-          "number": 46,
+          "id": "q_c46_ch05_1",
+          "shortsCode": "Круг 46",
           "time": 198.22,
-          "end": 200.76,
-          "title": "Что говорят имена и прозвища героя?"
+          "question": "Что говорят имена и прозвища героя?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_46.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch06",
@@ -876,21 +946,31 @@
           "title": "«Убирайся к чёрту!»"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 6,
+          "id": "q_c06_ch06_0",
+          "shortsCode": "Круг 6",
           "time": 30.0,
-          "end": 36.9,
-          "title": "Почему хозяйка смеет спросить «откуда у вас деньги»?"
+          "question": "Почему хозяйка смеет спросить «откуда у вас деньги»?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_06.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 7
         },
         {
-          "number": 39,
+          "id": "q_c39_ch06_1",
+          "shortsCode": "Круг 39",
           "time": 214.32,
-          "end": 219.5,
-          "title": "Почему тело выдаёт невидимку?"
+          "question": "Почему тело выдаёт невидимку?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_39.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch07",
@@ -1001,21 +1081,31 @@
           "title": "«Безголовый!»"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 6,
+          "id": "q_c06_ch07_0",
+          "shortsCode": "Круг 6",
           "time": 103.43,
-          "end": 106.17,
-          "title": "Почему хозяйка смеет спросить «откуда у вас деньги»?"
+          "question": "Почему хозяйка смеет спросить «откуда у вас деньги»?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_06.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         },
         {
-          "number": 29,
+          "id": "q_c29_ch07_1",
+          "shortsCode": "Круг 29",
           "time": 316.79,
-          "end": 333.25,
-          "title": "Почему герои принимают свои главные решения?"
+          "question": "Почему герои принимают свои главные решения?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_29.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 16
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch08",
@@ -1126,27 +1216,42 @@
           "title": "Голос из пустоты"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 3,
+          "id": "q_c03_ch08_0",
+          "shortsCode": "Круг 3",
           "time": 120.26,
-          "end": 122.26,
-          "title": "Кому принадлежит человек: почему его не оставят в покое?"
+          "question": "Кому принадлежит человек: почему его не оставят в покое?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_03.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         },
         {
-          "number": 40,
+          "id": "q_c40_ch08_1",
+          "shortsCode": "Круг 40",
           "time": 274.44,
-          "end": 289.82,
-          "title": "На какие роли распадается толпа?"
+          "question": "На какие роли распадается толпа?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_40.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 15
         },
         {
-          "number": 46,
+          "id": "q_c46_ch08_2",
+          "shortsCode": "Круг 46",
           "time": 290.48,
-          "end": 311.46,
-          "title": "Что говорят имена и прозвища героя?"
+          "question": "Что говорят имена и прозвища героя?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_46.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 21
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch09",
@@ -1257,21 +1362,31 @@
           "title": "«Всё сделаю»"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 38,
+          "id": "q_c38_ch09_0",
+          "shortsCode": "Круг 38",
           "time": 164.88,
-          "end": 167.2,
-          "title": "Марвел — трусливый дурак или стратег выживания?"
+          "question": "Марвел — трусливый дурак или стратег выживания?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_38.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         },
         {
-          "number": 39,
+          "id": "q_c39_ch09_1",
+          "shortsCode": "Круг 39",
           "time": 209.94,
-          "end": 219.88,
-          "title": "Почему тело выдаёт невидимку?"
+          "question": "Почему тело выдаёт невидимку?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_39.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 10
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch10",
@@ -1382,27 +1497,42 @@
           "title": "«Мне нужно платье»"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 3,
+          "id": "q_c03_ch10_0",
+          "shortsCode": "Круг 3",
           "time": 144.92,
-          "end": 153.38,
-          "title": "Кому принадлежит человек: почему его не оставят в покое?"
+          "question": "Кому принадлежит человек: почему его не оставят в покое?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_03.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 8
         },
         {
-          "number": 7,
+          "id": "q_c07_ch10_1",
+          "shortsCode": "Круг 7",
           "time": 256.34,
-          "end": 258.26,
-          "title": "Правда ли Гриффин «очень сожалеет» и почему Марвел сбегает?"
+          "question": "Правда ли Гриффин «очень сожалеет» и почему Марвел сбегает?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_07.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         },
         {
-          "number": 41,
+          "id": "q_c41_ch10_2",
+          "shortsCode": "Круг 41",
           "time": 281.82,
-          "end": 285.78,
-          "title": "Почему пустоту видят «пегой»: как работают ложные гипотезы?"
+          "question": "Почему пустоту видят «пегой»: как работают ложные гипотезы?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_41.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch11",
@@ -1513,21 +1643,31 @@
           "title": "Пустынный Айпинг"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 25,
+          "id": "q_c25_ch11_0",
+          "shortsCode": "Круг 25",
           "time": 211.87,
-          "end": 217.03,
-          "title": "Зачем трагедия начинается как деревенская комедия?"
+          "question": "Зачем трагедия начинается как деревенская комедия?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_25.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         },
         {
-          "number": 37,
+          "id": "q_c37_ch11_1",
+          "shortsCode": "Круг 37",
           "time": 281.65,
-          "end": 284.29,
-          "title": "Почему Гриффин проигрывает информационную войну?"
+          "question": "Почему Гриффин проигрывает информационную войну?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_37.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch12",
@@ -1638,21 +1778,31 @@
           "title": "«В листке ведь написано!»"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 37,
+          "id": "q_c37_ch12_0",
+          "shortsCode": "Круг 37",
           "time": 80.1,
-          "end": 83.88,
-          "title": "Почему Гриффин проигрывает информационную войну?"
+          "question": "Почему Гриффин проигрывает информационную войну?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_37.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         },
         {
-          "number": 38,
+          "id": "q_c38_ch12_1",
+          "shortsCode": "Круг 38",
           "time": 140.52,
-          "end": 156.14,
-          "title": "Марвел — трусливый дурак или стратег выживания?"
+          "question": "Марвел — трусливый дурак или стратег выживания?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_38.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 16
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch13",
@@ -1763,27 +1913,42 @@
           "title": "Пять выстрелов"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 36,
+          "id": "q_c36_ch13_0",
+          "shortsCode": "Круг 36",
           "time": 24.47,
-          "end": 29.57,
-          "title": "Зачем в романе о невидимке столько запертых дверей?"
+          "question": "Зачем в романе о невидимке столько запертых дверей?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_36.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         },
         {
-          "number": 40,
+          "id": "q_c40_ch13_1",
+          "shortsCode": "Круг 40",
           "time": 151.77,
-          "end": 168.51,
-          "title": "На какие роли распадается толпа?"
+          "question": "На какие роли распадается толпа?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_40.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 17
         },
         {
-          "number": 43,
+          "id": "q_c43_ch13_2",
+          "shortsCode": "Круг 43",
           "time": 334.55,
-          "end": 350.43,
-          "title": "Почему в романе о гениальном физике так тщательно считают деньги?"
+          "question": "Почему в романе о гениальном физике так тщательно считают деньги?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_43.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 16
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch14",
@@ -1894,27 +2059,42 @@
           "title": "Кулак по столу"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 8,
+          "id": "q_c08_ch14_0",
+          "shortsCode": "Круг 8",
           "time": 164.77,
-          "end": 166.63,
-          "title": "Чем Кемп отличается от Гриффина: два типа учёных?"
+          "question": "Чем Кемп отличается от Гриффина: два типа учёных?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_08.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         },
         {
-          "number": 28,
+          "id": "q_c28_ch14_1",
+          "shortsCode": "Круг 28",
           "time": 180.97,
-          "end": 196.55,
-          "title": "Что значат альбинизм Гриффина и смерть его отца?"
+          "question": "Что значат альбинизм Гриффина и смерть его отца?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_28.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 16
         },
         {
-          "number": 46,
+          "id": "q_c46_ch14_2",
+          "shortsCode": "Круг 46",
           "time": 324.17,
-          "end": 340.05,
-          "title": "Что говорят имена и прозвища героя?"
+          "question": "Что говорят имена и прозвища героя?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_46.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 16
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch15",
@@ -2025,21 +2205,31 @@
           "title": "Грохот наверху"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 29,
+          "id": "q_c29_ch15_0",
+          "shortsCode": "Круг 29",
           "time": 63.75,
-          "end": 65.93,
-          "title": "Почему герои принимают свои главные решения?"
+          "question": "Почему герои принимают свои главные решения?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_29.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         },
         {
-          "number": 37,
+          "id": "q_c37_ch15_1",
+          "shortsCode": "Круг 37",
           "time": 232.57,
-          "end": 248.03,
-          "title": "Почему Гриффин проигрывает информационную войну?"
+          "question": "Почему Гриффин проигрывает информационную войну?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_37.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 15
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch16",
@@ -2150,21 +2340,31 @@
           "title": "«Я обокрал отца»"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 9,
+          "id": "q_c09_ch16_0",
+          "shortsCode": "Круг 9",
           "time": 224.34,
-          "end": 226.32,
-          "title": "Зачем Уэллс отдал гениальное открытие психопату?"
+          "question": "Зачем Уэллс отдал гениальное открытие психопату?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_09.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         },
         {
-          "number": 10,
+          "id": "q_c10_ch16_1",
+          "shortsCode": "Круг 10",
           "time": 291.88,
-          "end": 307.12,
-          "title": "Совместимы ли таинственность и свобода?"
+          "question": "Совместимы ли таинственность и свобода?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_10.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 15
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch17",
@@ -2275,33 +2475,53 @@
           "title": "Глаз и свет"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 28,
+          "id": "q_c28_ch17_0",
+          "shortsCode": "Круг 28",
           "time": 66.78,
-          "end": 68.64,
-          "title": "Что значат альбинизм Гриффина и смерть его отца?"
+          "question": "Что значат альбинизм Гриффина и смерть его отца?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_28.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         },
         {
-          "number": 30,
+          "id": "q_c30_ch17_1",
+          "shortsCode": "Круг 30",
           "time": 98.28,
-          "end": 103.84,
-          "title": "Есть ли у Гриффина сакральное?"
+          "question": "Есть ли у Гриффина сакральное?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_30.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 6
         },
         {
-          "number": 35,
+          "id": "q_c35_ch17_2",
+          "shortsCode": "Круг 35",
           "time": 103.6,
-          "end": 119.64,
-          "title": "Как лондонская предыстория меняет оценку Гриффина?"
+          "question": "Как лондонская предыстория меняет оценку Гриффина?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_35.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 16
         },
         {
-          "number": 45,
+          "id": "q_c45_ch17_3",
+          "shortsCode": "Круг 45",
           "time": 271.84,
-          "end": 286.12,
-          "title": "Почему в мире книги нет семьи, а первая жертва бегства — ребёнок?"
+          "question": "Почему в мире книги нет семьи, а первая жертва бегства — ребёнок?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_45.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 14
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch18",
@@ -2412,27 +2632,42 @@
           "title": "Невидимый на улице"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 11,
+          "id": "q_c11_ch18_0",
+          "shortsCode": "Круг 11",
           "time": 53.36,
-          "end": 72.14,
-          "title": "Решают ли сверхспособности проблемы: «а что дальше?»"
+          "question": "Решают ли сверхспособности проблемы: «а что дальше?»",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_11.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 19
         },
         {
-          "number": 14,
+          "id": "q_c14_ch18_1",
+          "shortsCode": "Круг 14",
           "time": 210.14,
-          "end": 212.22,
-          "title": "Как человек дан самому себе и что такое поступок?"
+          "question": "Как человек дан самому себе и что такое поступок?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_14.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         },
         {
-          "number": 35,
+          "id": "q_c35_ch18_2",
+          "shortsCode": "Круг 35",
           "time": 237.7,
-          "end": 246.42,
-          "title": "Как лондонская предыстория меняет оценку Гриффина?"
+          "question": "Как лондонская предыстория меняет оценку Гриффина?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_35.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 9
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch19",
@@ -2543,33 +2778,53 @@
           "title": "Кемп у окна"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 12,
+          "id": "q_c12_ch19_0",
+          "shortsCode": "Круг 12",
           "time": 107.86,
-          "end": 125.98,
-          "title": "Почему у Гриффина два кошмара: «меня не замечают» и «меня слишком замечают»?"
+          "question": "Почему у Гриффина два кошмара: «меня не замечают» и «меня слишком замечают»?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_12.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 18
         },
         {
-          "number": 39,
+          "id": "q_c39_ch19_1",
+          "shortsCode": "Круг 39",
           "time": 148.16,
-          "end": 159.7,
-          "title": "Почему тело выдаёт невидимку?"
+          "question": "Почему тело выдаёт невидимку?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_39.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
         },
         {
-          "number": 44,
+          "id": "q_c44_ch19_2",
+          "shortsCode": "Круг 44",
           "time": 181.06,
-          "end": 193.5,
-          "title": "Что значит гимн «Когда мы лик Его узрим?»"
+          "question": "Что значит гимн «Когда мы лик Его узрим?»",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_44.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
         },
         {
-          "number": 46,
+          "id": "q_c46_ch19_3",
+          "shortsCode": "Круг 46",
           "time": 262.74,
-          "end": 284.0,
-          "title": "Что говорят имена и прозвища героя?"
+          "question": "Что говорят имена и прозвища героя?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_46.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 21
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch20",
@@ -2680,27 +2935,42 @@
           "title": "Снова на улице"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 12,
+          "id": "q_c12_ch20_0",
+          "shortsCode": "Круг 12",
           "time": 143.48,
-          "end": 150.66,
-          "title": "Почему у Гриффина два кошмара: «меня не замечают» и «меня слишком замечают»?"
+          "question": "Почему у Гриффина два кошмара: «меня не замечают» и «меня слишком замечают»?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_12.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 7
         },
         {
-          "number": 15,
+          "id": "q_c15_ch20_1",
+          "shortsCode": "Круг 15",
           "time": 187.48,
-          "end": 189.58,
-          "title": "Почему уникальность входит в мир как соблазн?"
+          "question": "Почему уникальность входит в мир как соблазн?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_15.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         },
         {
-          "number": 30,
+          "id": "q_c30_ch20_2",
+          "shortsCode": "Круг 30",
           "time": 223.04,
-          "end": 242.7,
-          "title": "Есть ли у Гриффина сакральное?"
+          "question": "Есть ли у Гриффина сакральное?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_30.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 20
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch21",
@@ -2811,33 +3081,53 @@
           "title": "«Я никогда никого не виню»"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 35,
+          "id": "q_c35_ch21_0",
+          "shortsCode": "Круг 35",
           "time": 55.8,
-          "end": 70.54,
-          "title": "Как лондонская предыстория меняет оценку Гриффина?"
+          "question": "Как лондонская предыстория меняет оценку Гриффина?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_35.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 15
         },
         {
-          "number": 36,
+          "id": "q_c36_ch21_1",
+          "shortsCode": "Круг 36",
           "time": 153.32,
-          "end": 166.74,
-          "title": "Зачем в романе о невидимке столько запертых дверей?"
+          "question": "Зачем в романе о невидимке столько запертых дверей?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_36.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 13
         },
         {
-          "number": 39,
+          "id": "q_c39_ch21_2",
+          "shortsCode": "Круг 39",
           "time": 286.34,
-          "end": 313.22,
-          "title": "Почему тело выдаёт невидимку?"
+          "question": "Почему тело выдаёт невидимку?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_39.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 27
         },
         {
-          "number": 42,
+          "id": "q_c42_ch21_3",
+          "shortsCode": "Круг 42",
           "time": 286.34,
-          "end": 313.22,
-          "title": "Зачем месяцы сжаты в абзац, а последние сутки растянуты на полкниги?"
+          "question": "Зачем месяцы сжаты в абзац, а последние сутки растянуты на полкниги?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_42.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 27
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch22",
@@ -2948,45 +3238,75 @@
           "title": "Бешенство"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 11,
+          "id": "q_c11_ch22_0",
+          "shortsCode": "Круг 11",
           "time": 72.28,
-          "end": 82.24,
-          "title": "Решают ли сверхспособности проблемы: «а что дальше?»"
+          "question": "Решают ли сверхспособности проблемы: «а что дальше?»",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_11.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 10
         },
         {
-          "number": 12,
+          "id": "q_c12_ch22_1",
+          "shortsCode": "Круг 12",
           "time": 131.16,
-          "end": 147.2,
-          "title": "Почему у Гриффина два кошмара: «меня не замечают» и «меня слишком замечают»?"
+          "question": "Почему у Гриффина два кошмара: «меня не замечают» и «меня слишком замечают»?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_12.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 16
         },
         {
-          "number": 14,
+          "id": "q_c14_ch22_2",
+          "shortsCode": "Круг 14",
           "time": 220.18,
-          "end": 224.0,
-          "title": "Как человек дан самому себе и что такое поступок?"
+          "question": "Как человек дан самому себе и что такое поступок?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_14.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         },
         {
-          "number": 35,
+          "id": "q_c35_ch22_3",
+          "shortsCode": "Круг 35",
           "time": 263.86,
-          "end": 294.16,
-          "title": "Как лондонская предыстория меняет оценку Гриффина?"
+          "question": "Как лондонская предыстория меняет оценку Гриффина?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_35.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 30
         },
         {
-          "number": 43,
+          "id": "q_c43_ch22_4",
+          "shortsCode": "Круг 43",
           "time": 263.86,
-          "end": 294.16,
-          "title": "Почему в романе о гениальном физике так тщательно считают деньги?"
+          "question": "Почему в романе о гениальном физике так тщательно считают деньги?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_43.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 30
         },
         {
-          "number": 45,
+          "id": "q_c45_ch22_5",
+          "shortsCode": "Круг 45",
           "time": 263.86,
-          "end": 294.16,
-          "title": "Почему в мире книги нет семьи, а первая жертва бегства — ребёнок?"
+          "question": "Почему в мире книги нет семьи, а первая жертва бегства — ребёнок?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_45.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 30
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch23",
@@ -3097,33 +3417,53 @@
           "title": "«Он бежал!»"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 9,
+          "id": "q_c09_ch23_0",
+          "shortsCode": "Круг 9",
           "time": 75.36,
-          "end": 80.12,
-          "title": "Зачем Уэллс отдал гениальное открытие психопату?"
+          "question": "Зачем Уэллс отдал гениальное открытие психопату?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_09.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 5
         },
         {
-          "number": 13,
+          "id": "q_c13_ch23_1",
+          "shortsCode": "Круг 13",
           "time": 214.54,
-          "end": 226.76,
-          "title": "Зачем Гриффину «царство террора», если у него нет цели?"
+          "question": "Зачем Гриффину «царство террора», если у него нет цели?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_13.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
         },
         {
-          "number": 15,
+          "id": "q_c15_ch23_2",
+          "shortsCode": "Круг 15",
           "time": 331.22,
-          "end": 345.08,
-          "title": "Почему уникальность входит в мир как соблазн?"
+          "question": "Почему уникальность входит в мир как соблазн?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_15.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 14
         },
         {
-          "number": 29,
+          "id": "q_c29_ch23_3",
+          "shortsCode": "Круг 29",
           "time": 344.8,
-          "end": 371.58,
-          "title": "Почему герои принимают свои главные решения?"
+          "question": "Почему герои принимают свои главные решения?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_29.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 27
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch24",
@@ -3234,33 +3574,53 @@
           "title": "Обращённая тайна"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 17,
+          "id": "q_c17_ch24_0",
+          "shortsCode": "Круг 17",
           "time": 132.26,
-          "end": 155.34,
-          "title": "Почему мы сочувствуем загнанному зверю и что сказал бы ему священник?"
+          "question": "Почему мы сочувствуем загнанному зверю и что сказал бы ему священник?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_17.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 23
         },
         {
-          "number": 31,
+          "id": "q_c31_ch24_1",
+          "shortsCode": "Круг 31",
           "time": 168.22,
-          "end": 178.66,
-          "title": "Какой символ в книге главный?"
+          "question": "Какой символ в книге главный?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_31.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 10
         },
         {
-          "number": 40,
+          "id": "q_c40_ch24_2",
+          "shortsCode": "Круг 40",
           "time": 268.82,
-          "end": 278.6,
-          "title": "На какие роли распадается толпа?"
+          "question": "На какие роли распадается толпа?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_40.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 10
         },
         {
-          "number": 45,
+          "id": "q_c45_ch24_3",
+          "shortsCode": "Круг 45",
           "time": 306.7,
-          "end": 326.62,
-          "title": "Почему в мире книги нет семьи, а первая жертва бегства — ребёнок?"
+          "question": "Почему в мире книги нет семьи, а первая жертва бегства — ребёнок?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_45.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 20
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch25",
@@ -3371,27 +3731,42 @@
           "title": "Весы"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 19,
+          "id": "q_c19_ch25_0",
+          "shortsCode": "Круг 19",
           "time": 62.66,
-          "end": 70.68,
-          "title": "Почему Арате мы прощаем убийства, а Гриффину нет?"
+          "question": "Почему Арате мы прощаем убийства, а Гриффину нет?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_19.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 8
         },
         {
-          "number": 24,
+          "id": "q_c24_ch25_1",
+          "shortsCode": "Круг 24",
           "time": 185.84,
-          "end": 206.56,
-          "title": "Кто рассказывает историю и почему он сочувствует Гриффину?"
+          "question": "Кто рассказывает историю и почему он сочувствует Гриффину?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_24.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 21
         },
         {
-          "number": 42,
+          "id": "q_c42_ch25_2",
+          "shortsCode": "Круг 42",
           "time": 259.68,
-          "end": 273.46,
-          "title": "Зачем месяцы сжаты в абзац, а последние сутки растянуты на полкниги?"
+          "question": "Зачем месяцы сжаты в абзац, а последние сутки растянуты на полкниги?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_42.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 14
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch26",
@@ -3502,39 +3877,64 @@
           "title": "Кемп у разбитого окна"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 13,
+          "id": "q_c13_ch26_0",
+          "shortsCode": "Круг 13",
           "time": 67.72,
-          "end": 87.98,
-          "title": "Зачем Гриффину «царство террора», если у него нет цели?"
+          "question": "Зачем Гриффину «царство террора», если у него нет цели?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_13.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 20
         },
         {
-          "number": 16,
+          "id": "q_c16_ch26_1",
+          "shortsCode": "Круг 16",
           "time": 107.38,
-          "end": 126.74,
-          "title": "Почему тайна Гриффина переходит к Марвелу: что такое онтология соблазна?"
+          "question": "Почему тайна Гриффина переходит к Марвелу: что такое онтология соблазна?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_16.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 19
         },
         {
-          "number": 29,
+          "id": "q_c29_ch26_2",
+          "shortsCode": "Круг 29",
           "time": 333.58,
-          "end": 359.44,
-          "title": "Почему герои принимают свои главные решения?"
+          "question": "Почему герои принимают свои главные решения?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_29.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 26
         },
         {
-          "number": 37,
+          "id": "q_c37_ch26_3",
+          "shortsCode": "Круг 37",
           "time": 333.58,
-          "end": 359.44,
-          "title": "Почему Гриффин проигрывает информационную войну?"
+          "question": "Почему Гриффин проигрывает информационную войну?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_37.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 26
         },
         {
-          "number": 44,
+          "id": "q_c44_ch26_4",
+          "shortsCode": "Круг 44",
           "time": 333.58,
-          "end": 359.44,
-          "title": "Что значит гимн «Когда мы лик Его узрим?»"
+          "question": "Что значит гимн «Когда мы лик Его узрим?»",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_44.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 26
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch27",
@@ -3645,27 +4045,42 @@
           "title": "Запертые виллы"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 26,
+          "id": "q_c26_ch27_0",
+          "shortsCode": "Круг 26",
           "time": 143.24,
-          "end": 150.06,
-          "title": "Зачем Кемп в финале оказывается на месте Гриффина?"
+          "question": "Зачем Кемп в финале оказывается на месте Гриффина?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_26.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 7
         },
         {
-          "number": 36,
+          "id": "q_c36_ch27_1",
+          "shortsCode": "Круг 36",
           "time": 151.14,
-          "end": 170.32,
-          "title": "Зачем в романе о невидимке столько запертых дверей?"
+          "question": "Зачем в романе о невидимке столько запертых дверей?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_36.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 19
         },
         {
-          "number": 40,
+          "id": "q_c40_ch27_2",
+          "shortsCode": "Круг 40",
           "time": 260.72,
-          "end": 276.58,
-          "title": "На какие роли распадается толпа?"
+          "question": "На какие роли распадается толпа?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_40.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 16
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch28",
@@ -3776,33 +4191,53 @@
           "title": "Убогая комната"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 20,
+          "id": "q_c20_ch28_0",
+          "shortsCode": "Круг 20",
           "time": 140.74,
-          "end": 147.68,
-          "title": "Чего не выдержал Гриффин?"
+          "question": "Чего не выдержал Гриффин?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_20.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 7
         },
         {
-          "number": 21,
+          "id": "q_c21_ch28_1",
+          "shortsCode": "Круг 21",
           "time": 278.3,
-          "end": 292.82,
-          "title": "Почему общество никогда не готово к открытию?"
+          "question": "Почему общество никогда не готово к открытию?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_21.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 15
         },
         {
-          "number": 32,
+          "id": "q_c32_ch28_2",
+          "shortsCode": "Круг 32",
           "time": 292.26,
-          "end": 323.3,
-          "title": "Почему толпа кричит «Покройте ему лицо!»?"
+          "question": "Почему толпа кричит «Покройте ему лицо!»?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_32.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 31
         },
         {
-          "number": 40,
+          "id": "q_c40_ch28_3",
+          "shortsCode": "Круг 40",
           "time": 292.26,
-          "end": 323.3,
-          "title": "На какие роли распадается толпа?"
+          "question": "На какие роли распадается толпа?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_40.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 31
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch29",
@@ -3913,45 +4348,75 @@
           "title": "Тайна сохранена"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 16,
+          "id": "q_c16_ch29_0",
+          "shortsCode": "Круг 16",
           "time": 237.56,
-          "end": 270.12,
-          "title": "Почему тайна Гриффина переходит к Марвелу: что такое онтология соблазна?"
+          "question": "Почему тайна Гриффина переходит к Марвелу: что такое онтология соблазна?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_16.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 33
         },
         {
-          "number": 18,
+          "id": "q_c18_ch29_1",
+          "shortsCode": "Круг 18",
           "time": 269.63,
-          "end": 298.96,
-          "title": "Зачем Уэллс написал эту книгу, если очевидные ответы банальны?"
+          "question": "Зачем Уэллс написал эту книгу, если очевидные ответы банальны?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_18.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 29
         },
         {
-          "number": 22,
+          "id": "q_c22_ch29_2",
+          "shortsCode": "Круг 22",
           "time": 298.16,
-          "end": 328.72,
-          "title": "Кого мы считаем чужим?"
+          "question": "Кого мы считаем чужим?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_22.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 31
         },
         {
-          "number": 23,
+          "id": "q_c23_ch29_3",
+          "shortsCode": "Круг 23",
           "time": 298.16,
-          "end": 328.72,
-          "title": "Как жить с неразрешимым противоречием?"
+          "question": "Как жить с неразрешимым противоречием?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_23.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 31
         },
         {
-          "number": 27,
+          "id": "q_c27_ch29_4",
+          "shortsCode": "Круг 27",
           "time": 298.16,
-          "end": 328.72,
-          "title": "Почему тайна в финале достаётся бродяге Марвелу?"
+          "question": "Почему тайна в финале достаётся бродяге Марвелу?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_27.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 31
         },
         {
-          "number": 34,
+          "id": "q_c34_ch29_5",
+          "shortsCode": "Круг 34",
           "time": 298.16,
-          "end": 328.72,
-          "title": "Где в моей жизни я миссис Холл, а где Гриффин?"
+          "question": "Где в моей жизни я миссис Холл, а где Гриффин?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_34.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 31
         }
-      ]
+      ],
+      "circles": []
     }
   ],
   "totalCirclesCount": 46
